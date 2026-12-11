@@ -1,0 +1,8195 @@
+[
+ {
+  "id": "pinguino_1",
+  "file": "pinguino_1.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino o orsetto numero 1, tempo terminato! Riportatelo alla cassa, grazie!",
+  "numero": 1
+ },
+ {
+  "id": "pinguino_2",
+  "file": "pinguino_2.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino o orsetto numero 2, tempo terminato! Riportatelo alla cassa, grazie!",
+  "numero": 2
+ },
+ {
+  "id": "pinguino_3",
+  "file": "pinguino_3.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino o orsetto numero 3, tempo terminato! Riportatelo alla cassa, grazie!",
+  "numero": 3
+ },
+ {
+  "id": "pinguino_4",
+  "file": "pinguino_4.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino o orsetto numero 4, tempo terminato! Riportatelo alla cassa, grazie!",
+  "numero": 4
+ },
+ {
+  "id": "pinguino_5",
+  "file": "pinguino_5.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino o orsetto numero 5, tempo terminato! Riportatelo alla cassa, grazie!",
+  "numero": 5
+ },
+ {
+  "id": "pinguino_6",
+  "file": "pinguino_6.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino o orsetto numero 6, tempo terminato! Riportatelo alla cassa, grazie!",
+  "numero": 6
+ },
+ {
+  "id": "pinguino_7",
+  "file": "pinguino_7.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino o orsetto numero 7, tempo terminato! Riportatelo alla cassa, grazie!",
+  "numero": 7
+ },
+ {
+  "id": "pinguino_8",
+  "file": "pinguino_8.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino o orsetto numero 8, tempo terminato! Riportatelo alla cassa, grazie!",
+  "numero": 8
+ },
+ {
+  "id": "pinguino_9",
+  "file": "pinguino_9.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino o orsetto numero 9, tempo terminato! Riportatelo alla cassa, grazie!",
+  "numero": 9
+ },
+ {
+  "id": "pinguino_10",
+  "file": "pinguino_10.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino o orsetto numero 10, tempo terminato! Riportatelo alla cassa, grazie!",
+  "numero": 10
+ },
+ {
+  "id": "pinguino_11",
+  "file": "pinguino_11.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino o orsetto numero 11, tempo terminato! Riportatelo alla cassa, grazie!",
+  "numero": 11
+ },
+ {
+  "id": "pinguino_12",
+  "file": "pinguino_12.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino o orsetto numero 12, tempo terminato! Riportatelo alla cassa, grazie!",
+  "numero": 12
+ },
+ {
+  "id": "pinguino_13",
+  "file": "pinguino_13.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino o orsetto numero 13, tempo terminato! Riportatelo alla cassa, grazie!",
+  "numero": 13
+ },
+ {
+  "id": "pinguino_14",
+  "file": "pinguino_14.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino o orsetto numero 14, tempo terminato! Riportatelo alla cassa, grazie!",
+  "numero": 14
+ },
+ {
+  "id": "pinguino_15",
+  "file": "pinguino_15.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino o orsetto numero 15, tempo terminato! Riportatelo alla cassa, grazie!",
+  "numero": 15
+ },
+ {
+  "id": "pinguino_16",
+  "file": "pinguino_16.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino o orsetto numero 16, tempo terminato! Riportatelo alla cassa, grazie!",
+  "numero": 16
+ },
+ {
+  "id": "pinguino_17",
+  "file": "pinguino_17.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino o orsetto numero 17, tempo terminato! Riportatelo alla cassa, grazie!",
+  "numero": 17
+ },
+ {
+  "id": "pinguino_18",
+  "file": "pinguino_18.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino o orsetto numero 18, tempo terminato! Riportatelo alla cassa, grazie!",
+  "numero": 18
+ },
+ {
+  "id": "pinguino_19",
+  "file": "pinguino_19.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino o orsetto numero 19, tempo terminato! Riportatelo alla cassa, grazie!",
+  "numero": 19
+ },
+ {
+  "id": "pinguino_20",
+  "file": "pinguino_20.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino o orsetto numero 20, tempo terminato! Riportatelo alla cassa, grazie!",
+  "numero": 20
+ },
+ {
+  "id": "pinguino_sollecito_1",
+  "file": "pinguino_sollecito_1.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino o orsetto numero 1... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici ti aspettano!",
+  "numero": 1
+ },
+ {
+  "id": "pinguino_sollecito_2",
+  "file": "pinguino_sollecito_2.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino o orsetto numero 2... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici ti aspettano!",
+  "numero": 2
+ },
+ {
+  "id": "pinguino_sollecito_3",
+  "file": "pinguino_sollecito_3.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino o orsetto numero 3... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici ti aspettano!",
+  "numero": 3
+ },
+ {
+  "id": "pinguino_sollecito_4",
+  "file": "pinguino_sollecito_4.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino o orsetto numero 4... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici ti aspettano!",
+  "numero": 4
+ },
+ {
+  "id": "pinguino_sollecito_5",
+  "file": "pinguino_sollecito_5.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino o orsetto numero 5... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici ti aspettano!",
+  "numero": 5
+ },
+ {
+  "id": "pinguino_sollecito_6",
+  "file": "pinguino_sollecito_6.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino o orsetto numero 6... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici ti aspettano!",
+  "numero": 6
+ },
+ {
+  "id": "pinguino_sollecito_7",
+  "file": "pinguino_sollecito_7.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino o orsetto numero 7... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici ti aspettano!",
+  "numero": 7
+ },
+ {
+  "id": "pinguino_sollecito_8",
+  "file": "pinguino_sollecito_8.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino o orsetto numero 8... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici ti aspettano!",
+  "numero": 8
+ },
+ {
+  "id": "pinguino_sollecito_9",
+  "file": "pinguino_sollecito_9.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino o orsetto numero 9... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici ti aspettano!",
+  "numero": 9
+ },
+ {
+  "id": "pinguino_sollecito_10",
+  "file": "pinguino_sollecito_10.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino o orsetto numero 10... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici ti aspettano!",
+  "numero": 10
+ },
+ {
+  "id": "pinguino_sollecito_11",
+  "file": "pinguino_sollecito_11.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino o orsetto numero 11... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici ti aspettano!",
+  "numero": 11
+ },
+ {
+  "id": "pinguino_sollecito_12",
+  "file": "pinguino_sollecito_12.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino o orsetto numero 12... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici ti aspettano!",
+  "numero": 12
+ },
+ {
+  "id": "pinguino_sollecito_13",
+  "file": "pinguino_sollecito_13.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino o orsetto numero 13... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici ti aspettano!",
+  "numero": 13
+ },
+ {
+  "id": "pinguino_sollecito_14",
+  "file": "pinguino_sollecito_14.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino o orsetto numero 14... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici ti aspettano!",
+  "numero": 14
+ },
+ {
+  "id": "pinguino_sollecito_15",
+  "file": "pinguino_sollecito_15.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino o orsetto numero 15... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici ti aspettano!",
+  "numero": 15
+ },
+ {
+  "id": "pinguino_sollecito_16",
+  "file": "pinguino_sollecito_16.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino o orsetto numero 16... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici ti aspettano!",
+  "numero": 16
+ },
+ {
+  "id": "pinguino_sollecito_17",
+  "file": "pinguino_sollecito_17.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino o orsetto numero 17... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici ti aspettano!",
+  "numero": 17
+ },
+ {
+  "id": "pinguino_sollecito_18",
+  "file": "pinguino_sollecito_18.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino o orsetto numero 18... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici ti aspettano!",
+  "numero": 18
+ },
+ {
+  "id": "pinguino_sollecito_19",
+  "file": "pinguino_sollecito_19.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino o orsetto numero 19... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici ti aspettano!",
+  "numero": 19
+ },
+ {
+  "id": "pinguino_sollecito_20",
+  "file": "pinguino_sollecito_20.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino o orsetto numero 20... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici ti aspettano!",
+  "numero": 20
+ },
+ {
+  "id": "pinguino_ultima_1",
+  "file": "pinguino_ultima_1.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino o orsetto numero 1, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 1
+ },
+ {
+  "id": "pinguino_ultima_2",
+  "file": "pinguino_ultima_2.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino o orsetto numero 2, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 2
+ },
+ {
+  "id": "pinguino_ultima_3",
+  "file": "pinguino_ultima_3.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino o orsetto numero 3, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 3
+ },
+ {
+  "id": "pinguino_ultima_4",
+  "file": "pinguino_ultima_4.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino o orsetto numero 4, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 4
+ },
+ {
+  "id": "pinguino_ultima_5",
+  "file": "pinguino_ultima_5.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino o orsetto numero 5, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 5
+ },
+ {
+  "id": "pinguino_ultima_6",
+  "file": "pinguino_ultima_6.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino o orsetto numero 6, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 6
+ },
+ {
+  "id": "pinguino_ultima_7",
+  "file": "pinguino_ultima_7.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino o orsetto numero 7, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 7
+ },
+ {
+  "id": "pinguino_ultima_8",
+  "file": "pinguino_ultima_8.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino o orsetto numero 8, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 8
+ },
+ {
+  "id": "pinguino_ultima_9",
+  "file": "pinguino_ultima_9.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino o orsetto numero 9, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 9
+ },
+ {
+  "id": "pinguino_ultima_10",
+  "file": "pinguino_ultima_10.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino o orsetto numero 10, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 10
+ },
+ {
+  "id": "pinguino_ultima_11",
+  "file": "pinguino_ultima_11.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino o orsetto numero 11, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 11
+ },
+ {
+  "id": "pinguino_ultima_12",
+  "file": "pinguino_ultima_12.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino o orsetto numero 12, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 12
+ },
+ {
+  "id": "pinguino_ultima_13",
+  "file": "pinguino_ultima_13.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino o orsetto numero 13, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 13
+ },
+ {
+  "id": "pinguino_ultima_14",
+  "file": "pinguino_ultima_14.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino o orsetto numero 14, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 14
+ },
+ {
+  "id": "pinguino_ultima_15",
+  "file": "pinguino_ultima_15.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino o orsetto numero 15, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 15
+ },
+ {
+  "id": "pinguino_ultima_16",
+  "file": "pinguino_ultima_16.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino o orsetto numero 16, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 16
+ },
+ {
+  "id": "pinguino_ultima_17",
+  "file": "pinguino_ultima_17.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino o orsetto numero 17, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 17
+ },
+ {
+  "id": "pinguino_ultima_18",
+  "file": "pinguino_ultima_18.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino o orsetto numero 18, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 18
+ },
+ {
+  "id": "pinguino_ultima_19",
+  "file": "pinguino_ultima_19.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino o orsetto numero 19, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 19
+ },
+ {
+  "id": "pinguino_ultima_20",
+  "file": "pinguino_ultima_20.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino o orsetto numero 20, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 20
+ },
+ {
+  "id": "pinguino_documenti_1",
+  "file": "pinguino_documenti_1.mp3",
+  "categoria": "pinguini_documenti",
+  "testo": "Attenzione! Pinguino o orsetto numero 1, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
+  "numero": 1
+ },
+ {
+  "id": "pinguino_documenti_2",
+  "file": "pinguino_documenti_2.mp3",
+  "categoria": "pinguini_documenti",
+  "testo": "Attenzione! Pinguino o orsetto numero 2, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
+  "numero": 2
+ },
+ {
+  "id": "pinguino_documenti_3",
+  "file": "pinguino_documenti_3.mp3",
+  "categoria": "pinguini_documenti",
+  "testo": "Attenzione! Pinguino o orsetto numero 3, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
+  "numero": 3
+ },
+ {
+  "id": "pinguino_documenti_4",
+  "file": "pinguino_documenti_4.mp3",
+  "categoria": "pinguini_documenti",
+  "testo": "Attenzione! Pinguino o orsetto numero 4, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
+  "numero": 4
+ },
+ {
+  "id": "pinguino_documenti_5",
+  "file": "pinguino_documenti_5.mp3",
+  "categoria": "pinguini_documenti",
+  "testo": "Attenzione! Pinguino o orsetto numero 5, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
+  "numero": 5
+ },
+ {
+  "id": "pinguino_documenti_6",
+  "file": "pinguino_documenti_6.mp3",
+  "categoria": "pinguini_documenti",
+  "testo": "Attenzione! Pinguino o orsetto numero 6, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
+  "numero": 6
+ },
+ {
+  "id": "pinguino_documenti_7",
+  "file": "pinguino_documenti_7.mp3",
+  "categoria": "pinguini_documenti",
+  "testo": "Attenzione! Pinguino o orsetto numero 7, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
+  "numero": 7
+ },
+ {
+  "id": "pinguino_documenti_8",
+  "file": "pinguino_documenti_8.mp3",
+  "categoria": "pinguini_documenti",
+  "testo": "Attenzione! Pinguino o orsetto numero 8, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
+  "numero": 8
+ },
+ {
+  "id": "pinguino_documenti_9",
+  "file": "pinguino_documenti_9.mp3",
+  "categoria": "pinguini_documenti",
+  "testo": "Attenzione! Pinguino o orsetto numero 9, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
+  "numero": 9
+ },
+ {
+  "id": "pinguino_documenti_10",
+  "file": "pinguino_documenti_10.mp3",
+  "categoria": "pinguini_documenti",
+  "testo": "Attenzione! Pinguino o orsetto numero 10, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
+  "numero": 10
+ },
+ {
+  "id": "pinguino_documenti_11",
+  "file": "pinguino_documenti_11.mp3",
+  "categoria": "pinguini_documenti",
+  "testo": "Attenzione! Pinguino o orsetto numero 11, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
+  "numero": 11
+ },
+ {
+  "id": "pinguino_documenti_12",
+  "file": "pinguino_documenti_12.mp3",
+  "categoria": "pinguini_documenti",
+  "testo": "Attenzione! Pinguino o orsetto numero 12, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
+  "numero": 12
+ },
+ {
+  "id": "pinguino_documenti_13",
+  "file": "pinguino_documenti_13.mp3",
+  "categoria": "pinguini_documenti",
+  "testo": "Attenzione! Pinguino o orsetto numero 13, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
+  "numero": 13
+ },
+ {
+  "id": "pinguino_documenti_14",
+  "file": "pinguino_documenti_14.mp3",
+  "categoria": "pinguini_documenti",
+  "testo": "Attenzione! Pinguino o orsetto numero 14, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
+  "numero": 14
+ },
+ {
+  "id": "pinguino_documenti_15",
+  "file": "pinguino_documenti_15.mp3",
+  "categoria": "pinguini_documenti",
+  "testo": "Attenzione! Pinguino o orsetto numero 15, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
+  "numero": 15
+ },
+ {
+  "id": "pinguino_documenti_16",
+  "file": "pinguino_documenti_16.mp3",
+  "categoria": "pinguini_documenti",
+  "testo": "Attenzione! Pinguino o orsetto numero 16, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
+  "numero": 16
+ },
+ {
+  "id": "pinguino_documenti_17",
+  "file": "pinguino_documenti_17.mp3",
+  "categoria": "pinguini_documenti",
+  "testo": "Attenzione! Pinguino o orsetto numero 17, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
+  "numero": 17
+ },
+ {
+  "id": "pinguino_documenti_18",
+  "file": "pinguino_documenti_18.mp3",
+  "categoria": "pinguini_documenti",
+  "testo": "Attenzione! Pinguino o orsetto numero 18, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
+  "numero": 18
+ },
+ {
+  "id": "pinguino_documenti_19",
+  "file": "pinguino_documenti_19.mp3",
+  "categoria": "pinguini_documenti",
+  "testo": "Attenzione! Pinguino o orsetto numero 19, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
+  "numero": 19
+ },
+ {
+  "id": "pinguino_documenti_20",
+  "file": "pinguino_documenti_20.mp3",
+  "categoria": "pinguini_documenti",
+  "testo": "Attenzione! Pinguino o orsetto numero 20, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
+  "numero": 20
+ },
+ {
+  "id": "turno_num_1",
+  "file": "turno_num_1.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 1!",
+  "numero": 1
+ },
+ {
+  "id": "turno_num_2",
+  "file": "turno_num_2.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 2!",
+  "numero": 2
+ },
+ {
+  "id": "turno_num_3",
+  "file": "turno_num_3.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 3!",
+  "numero": 3
+ },
+ {
+  "id": "turno_num_4",
+  "file": "turno_num_4.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 4!",
+  "numero": 4
+ },
+ {
+  "id": "turno_num_5",
+  "file": "turno_num_5.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 5!",
+  "numero": 5
+ },
+ {
+  "id": "turno_num_6",
+  "file": "turno_num_6.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 6!",
+  "numero": 6
+ },
+ {
+  "id": "turno_num_7",
+  "file": "turno_num_7.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 7!",
+  "numero": 7
+ },
+ {
+  "id": "turno_num_8",
+  "file": "turno_num_8.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 8!",
+  "numero": 8
+ },
+ {
+  "id": "turno_num_9",
+  "file": "turno_num_9.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 9!",
+  "numero": 9
+ },
+ {
+  "id": "turno_num_10",
+  "file": "turno_num_10.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 10!",
+  "numero": 10
+ },
+ {
+  "id": "turno_num_11",
+  "file": "turno_num_11.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 11!",
+  "numero": 11
+ },
+ {
+  "id": "turno_num_12",
+  "file": "turno_num_12.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 12!",
+  "numero": 12
+ },
+ {
+  "id": "turno_num_13",
+  "file": "turno_num_13.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 13!",
+  "numero": 13
+ },
+ {
+  "id": "turno_num_14",
+  "file": "turno_num_14.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 14!",
+  "numero": 14
+ },
+ {
+  "id": "turno_num_15",
+  "file": "turno_num_15.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 15!",
+  "numero": 15
+ },
+ {
+  "id": "turno_num_16",
+  "file": "turno_num_16.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 16!",
+  "numero": 16
+ },
+ {
+  "id": "turno_num_17",
+  "file": "turno_num_17.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 17!",
+  "numero": 17
+ },
+ {
+  "id": "turno_num_18",
+  "file": "turno_num_18.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 18!",
+  "numero": 18
+ },
+ {
+  "id": "turno_num_19",
+  "file": "turno_num_19.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 19!",
+  "numero": 19
+ },
+ {
+  "id": "turno_num_20",
+  "file": "turno_num_20.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 20!",
+  "numero": 20
+ },
+ {
+  "id": "turno_num_21",
+  "file": "turno_num_21.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 21!",
+  "numero": 21
+ },
+ {
+  "id": "turno_num_22",
+  "file": "turno_num_22.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 22!",
+  "numero": 22
+ },
+ {
+  "id": "turno_num_23",
+  "file": "turno_num_23.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 23!",
+  "numero": 23
+ },
+ {
+  "id": "turno_num_24",
+  "file": "turno_num_24.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 24!",
+  "numero": 24
+ },
+ {
+  "id": "turno_num_25",
+  "file": "turno_num_25.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 25!",
+  "numero": 25
+ },
+ {
+  "id": "turno_num_26",
+  "file": "turno_num_26.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 26!",
+  "numero": 26
+ },
+ {
+  "id": "turno_num_27",
+  "file": "turno_num_27.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 27!",
+  "numero": 27
+ },
+ {
+  "id": "turno_num_28",
+  "file": "turno_num_28.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 28!",
+  "numero": 28
+ },
+ {
+  "id": "turno_num_29",
+  "file": "turno_num_29.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 29!",
+  "numero": 29
+ },
+ {
+  "id": "turno_num_30",
+  "file": "turno_num_30.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 30!",
+  "numero": 30
+ },
+ {
+  "id": "turno_num_31",
+  "file": "turno_num_31.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 31!",
+  "numero": 31
+ },
+ {
+  "id": "turno_num_32",
+  "file": "turno_num_32.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 32!",
+  "numero": 32
+ },
+ {
+  "id": "turno_num_33",
+  "file": "turno_num_33.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 33!",
+  "numero": 33
+ },
+ {
+  "id": "turno_num_34",
+  "file": "turno_num_34.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 34!",
+  "numero": 34
+ },
+ {
+  "id": "turno_num_35",
+  "file": "turno_num_35.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 35!",
+  "numero": 35
+ },
+ {
+  "id": "turno_num_36",
+  "file": "turno_num_36.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 36!",
+  "numero": 36
+ },
+ {
+  "id": "turno_num_37",
+  "file": "turno_num_37.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 37!",
+  "numero": 37
+ },
+ {
+  "id": "turno_num_38",
+  "file": "turno_num_38.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 38!",
+  "numero": 38
+ },
+ {
+  "id": "turno_num_39",
+  "file": "turno_num_39.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 39!",
+  "numero": 39
+ },
+ {
+  "id": "turno_num_40",
+  "file": "turno_num_40.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 40!",
+  "numero": 40
+ },
+ {
+  "id": "turno_num_41",
+  "file": "turno_num_41.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 41!",
+  "numero": 41
+ },
+ {
+  "id": "turno_num_42",
+  "file": "turno_num_42.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 42!",
+  "numero": 42
+ },
+ {
+  "id": "turno_num_43",
+  "file": "turno_num_43.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 43!",
+  "numero": 43
+ },
+ {
+  "id": "turno_num_44",
+  "file": "turno_num_44.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 44!",
+  "numero": 44
+ },
+ {
+  "id": "turno_num_45",
+  "file": "turno_num_45.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 45!",
+  "numero": 45
+ },
+ {
+  "id": "turno_num_46",
+  "file": "turno_num_46.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 46!",
+  "numero": 46
+ },
+ {
+  "id": "turno_num_47",
+  "file": "turno_num_47.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 47!",
+  "numero": 47
+ },
+ {
+  "id": "turno_num_48",
+  "file": "turno_num_48.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 48!",
+  "numero": 48
+ },
+ {
+  "id": "turno_num_49",
+  "file": "turno_num_49.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 49!",
+  "numero": 49
+ },
+ {
+  "id": "turno_num_50",
+  "file": "turno_num_50.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 50!",
+  "numero": 50
+ },
+ {
+  "id": "turno_num_51",
+  "file": "turno_num_51.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 51!",
+  "numero": 51
+ },
+ {
+  "id": "turno_num_52",
+  "file": "turno_num_52.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 52!",
+  "numero": 52
+ },
+ {
+  "id": "turno_num_53",
+  "file": "turno_num_53.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 53!",
+  "numero": 53
+ },
+ {
+  "id": "turno_num_54",
+  "file": "turno_num_54.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 54!",
+  "numero": 54
+ },
+ {
+  "id": "turno_num_55",
+  "file": "turno_num_55.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 55!",
+  "numero": 55
+ },
+ {
+  "id": "turno_num_56",
+  "file": "turno_num_56.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 56!",
+  "numero": 56
+ },
+ {
+  "id": "turno_num_57",
+  "file": "turno_num_57.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 57!",
+  "numero": 57
+ },
+ {
+  "id": "turno_num_58",
+  "file": "turno_num_58.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 58!",
+  "numero": 58
+ },
+ {
+  "id": "turno_num_59",
+  "file": "turno_num_59.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 59!",
+  "numero": 59
+ },
+ {
+  "id": "turno_num_60",
+  "file": "turno_num_60.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 60!",
+  "numero": 60
+ },
+ {
+  "id": "turno_num_61",
+  "file": "turno_num_61.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 61!",
+  "numero": 61
+ },
+ {
+  "id": "turno_num_62",
+  "file": "turno_num_62.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 62!",
+  "numero": 62
+ },
+ {
+  "id": "turno_num_63",
+  "file": "turno_num_63.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 63!",
+  "numero": 63
+ },
+ {
+  "id": "turno_num_64",
+  "file": "turno_num_64.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 64!",
+  "numero": 64
+ },
+ {
+  "id": "turno_num_65",
+  "file": "turno_num_65.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 65!",
+  "numero": 65
+ },
+ {
+  "id": "turno_num_66",
+  "file": "turno_num_66.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 66!",
+  "numero": 66
+ },
+ {
+  "id": "turno_num_67",
+  "file": "turno_num_67.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 67!",
+  "numero": 67
+ },
+ {
+  "id": "turno_num_68",
+  "file": "turno_num_68.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 68!",
+  "numero": 68
+ },
+ {
+  "id": "turno_num_69",
+  "file": "turno_num_69.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 69!",
+  "numero": 69
+ },
+ {
+  "id": "turno_num_70",
+  "file": "turno_num_70.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 70!",
+  "numero": 70
+ },
+ {
+  "id": "turno_num_71",
+  "file": "turno_num_71.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 71!",
+  "numero": 71
+ },
+ {
+  "id": "turno_num_72",
+  "file": "turno_num_72.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 72!",
+  "numero": 72
+ },
+ {
+  "id": "turno_num_73",
+  "file": "turno_num_73.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 73!",
+  "numero": 73
+ },
+ {
+  "id": "turno_num_74",
+  "file": "turno_num_74.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 74!",
+  "numero": 74
+ },
+ {
+  "id": "turno_num_75",
+  "file": "turno_num_75.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 75!",
+  "numero": 75
+ },
+ {
+  "id": "turno_num_76",
+  "file": "turno_num_76.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 76!",
+  "numero": 76
+ },
+ {
+  "id": "turno_num_77",
+  "file": "turno_num_77.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 77!",
+  "numero": 77
+ },
+ {
+  "id": "turno_num_78",
+  "file": "turno_num_78.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 78!",
+  "numero": 78
+ },
+ {
+  "id": "turno_num_79",
+  "file": "turno_num_79.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 79!",
+  "numero": 79
+ },
+ {
+  "id": "turno_num_80",
+  "file": "turno_num_80.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 80!",
+  "numero": 80
+ },
+ {
+  "id": "turno_num_81",
+  "file": "turno_num_81.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 81!",
+  "numero": 81
+ },
+ {
+  "id": "turno_num_82",
+  "file": "turno_num_82.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 82!",
+  "numero": 82
+ },
+ {
+  "id": "turno_num_83",
+  "file": "turno_num_83.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 83!",
+  "numero": 83
+ },
+ {
+  "id": "turno_num_84",
+  "file": "turno_num_84.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 84!",
+  "numero": 84
+ },
+ {
+  "id": "turno_num_85",
+  "file": "turno_num_85.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 85!",
+  "numero": 85
+ },
+ {
+  "id": "turno_num_86",
+  "file": "turno_num_86.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 86!",
+  "numero": 86
+ },
+ {
+  "id": "turno_num_87",
+  "file": "turno_num_87.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 87!",
+  "numero": 87
+ },
+ {
+  "id": "turno_num_88",
+  "file": "turno_num_88.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 88!",
+  "numero": 88
+ },
+ {
+  "id": "turno_num_89",
+  "file": "turno_num_89.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 89!",
+  "numero": 89
+ },
+ {
+  "id": "turno_num_90",
+  "file": "turno_num_90.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 90!",
+  "numero": 90
+ },
+ {
+  "id": "turno_num_91",
+  "file": "turno_num_91.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 91!",
+  "numero": 91
+ },
+ {
+  "id": "turno_num_92",
+  "file": "turno_num_92.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 92!",
+  "numero": 92
+ },
+ {
+  "id": "turno_num_93",
+  "file": "turno_num_93.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 93!",
+  "numero": 93
+ },
+ {
+  "id": "turno_num_94",
+  "file": "turno_num_94.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 94!",
+  "numero": 94
+ },
+ {
+  "id": "turno_num_95",
+  "file": "turno_num_95.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 95!",
+  "numero": 95
+ },
+ {
+  "id": "turno_num_96",
+  "file": "turno_num_96.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 96!",
+  "numero": 96
+ },
+ {
+  "id": "turno_num_97",
+  "file": "turno_num_97.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 97!",
+  "numero": 97
+ },
+ {
+  "id": "turno_num_98",
+  "file": "turno_num_98.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 98!",
+  "numero": 98
+ },
+ {
+  "id": "turno_num_99",
+  "file": "turno_num_99.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 99!",
+  "numero": 99
+ },
+ {
+  "id": "turno_num_100",
+  "file": "turno_num_100.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 100!",
+  "numero": 100
+ },
+ {
+  "id": "turno_num_101",
+  "file": "turno_num_101.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 101!",
+  "numero": 101
+ },
+ {
+  "id": "turno_num_102",
+  "file": "turno_num_102.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 102!",
+  "numero": 102
+ },
+ {
+  "id": "turno_num_103",
+  "file": "turno_num_103.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 103!",
+  "numero": 103
+ },
+ {
+  "id": "turno_num_104",
+  "file": "turno_num_104.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 104!",
+  "numero": 104
+ },
+ {
+  "id": "turno_num_105",
+  "file": "turno_num_105.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 105!",
+  "numero": 105
+ },
+ {
+  "id": "turno_num_106",
+  "file": "turno_num_106.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 106!",
+  "numero": 106
+ },
+ {
+  "id": "turno_num_107",
+  "file": "turno_num_107.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 107!",
+  "numero": 107
+ },
+ {
+  "id": "turno_num_108",
+  "file": "turno_num_108.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 108!",
+  "numero": 108
+ },
+ {
+  "id": "turno_num_109",
+  "file": "turno_num_109.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 109!",
+  "numero": 109
+ },
+ {
+  "id": "turno_num_110",
+  "file": "turno_num_110.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 110!",
+  "numero": 110
+ },
+ {
+  "id": "turno_num_111",
+  "file": "turno_num_111.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 111!",
+  "numero": 111
+ },
+ {
+  "id": "turno_num_112",
+  "file": "turno_num_112.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 112!",
+  "numero": 112
+ },
+ {
+  "id": "turno_num_113",
+  "file": "turno_num_113.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 113!",
+  "numero": 113
+ },
+ {
+  "id": "turno_num_114",
+  "file": "turno_num_114.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 114!",
+  "numero": 114
+ },
+ {
+  "id": "turno_num_115",
+  "file": "turno_num_115.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 115!",
+  "numero": 115
+ },
+ {
+  "id": "turno_num_116",
+  "file": "turno_num_116.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 116!",
+  "numero": 116
+ },
+ {
+  "id": "turno_num_117",
+  "file": "turno_num_117.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 117!",
+  "numero": 117
+ },
+ {
+  "id": "turno_num_118",
+  "file": "turno_num_118.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 118!",
+  "numero": 118
+ },
+ {
+  "id": "turno_num_119",
+  "file": "turno_num_119.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 119!",
+  "numero": 119
+ },
+ {
+  "id": "turno_num_120",
+  "file": "turno_num_120.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 120!",
+  "numero": 120
+ },
+ {
+  "id": "turno_num_121",
+  "file": "turno_num_121.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 121!",
+  "numero": 121
+ },
+ {
+  "id": "turno_num_122",
+  "file": "turno_num_122.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 122!",
+  "numero": 122
+ },
+ {
+  "id": "turno_num_123",
+  "file": "turno_num_123.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 123!",
+  "numero": 123
+ },
+ {
+  "id": "turno_num_124",
+  "file": "turno_num_124.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 124!",
+  "numero": 124
+ },
+ {
+  "id": "turno_num_125",
+  "file": "turno_num_125.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 125!",
+  "numero": 125
+ },
+ {
+  "id": "turno_num_126",
+  "file": "turno_num_126.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 126!",
+  "numero": 126
+ },
+ {
+  "id": "turno_num_127",
+  "file": "turno_num_127.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 127!",
+  "numero": 127
+ },
+ {
+  "id": "turno_num_128",
+  "file": "turno_num_128.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 128!",
+  "numero": 128
+ },
+ {
+  "id": "turno_num_129",
+  "file": "turno_num_129.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 129!",
+  "numero": 129
+ },
+ {
+  "id": "turno_num_130",
+  "file": "turno_num_130.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 130!",
+  "numero": 130
+ },
+ {
+  "id": "turno_num_131",
+  "file": "turno_num_131.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 131!",
+  "numero": 131
+ },
+ {
+  "id": "turno_num_132",
+  "file": "turno_num_132.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 132!",
+  "numero": 132
+ },
+ {
+  "id": "turno_num_133",
+  "file": "turno_num_133.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 133!",
+  "numero": 133
+ },
+ {
+  "id": "turno_num_134",
+  "file": "turno_num_134.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 134!",
+  "numero": 134
+ },
+ {
+  "id": "turno_num_135",
+  "file": "turno_num_135.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 135!",
+  "numero": 135
+ },
+ {
+  "id": "turno_num_136",
+  "file": "turno_num_136.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 136!",
+  "numero": 136
+ },
+ {
+  "id": "turno_num_137",
+  "file": "turno_num_137.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 137!",
+  "numero": 137
+ },
+ {
+  "id": "turno_num_138",
+  "file": "turno_num_138.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 138!",
+  "numero": 138
+ },
+ {
+  "id": "turno_num_139",
+  "file": "turno_num_139.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 139!",
+  "numero": 139
+ },
+ {
+  "id": "turno_num_140",
+  "file": "turno_num_140.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 140!",
+  "numero": 140
+ },
+ {
+  "id": "turno_num_141",
+  "file": "turno_num_141.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 141!",
+  "numero": 141
+ },
+ {
+  "id": "turno_num_142",
+  "file": "turno_num_142.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 142!",
+  "numero": 142
+ },
+ {
+  "id": "turno_num_143",
+  "file": "turno_num_143.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 143!",
+  "numero": 143
+ },
+ {
+  "id": "turno_num_144",
+  "file": "turno_num_144.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 144!",
+  "numero": 144
+ },
+ {
+  "id": "turno_num_145",
+  "file": "turno_num_145.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 145!",
+  "numero": 145
+ },
+ {
+  "id": "turno_num_146",
+  "file": "turno_num_146.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 146!",
+  "numero": 146
+ },
+ {
+  "id": "turno_num_147",
+  "file": "turno_num_147.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 147!",
+  "numero": 147
+ },
+ {
+  "id": "turno_num_148",
+  "file": "turno_num_148.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 148!",
+  "numero": 148
+ },
+ {
+  "id": "turno_num_149",
+  "file": "turno_num_149.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 149!",
+  "numero": 149
+ },
+ {
+  "id": "turno_num_150",
+  "file": "turno_num_150.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 150!",
+  "numero": 150
+ },
+ {
+  "id": "turno_num_151",
+  "file": "turno_num_151.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 151!",
+  "numero": 151
+ },
+ {
+  "id": "turno_num_152",
+  "file": "turno_num_152.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 152!",
+  "numero": 152
+ },
+ {
+  "id": "turno_num_153",
+  "file": "turno_num_153.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 153!",
+  "numero": 153
+ },
+ {
+  "id": "turno_num_154",
+  "file": "turno_num_154.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 154!",
+  "numero": 154
+ },
+ {
+  "id": "turno_num_155",
+  "file": "turno_num_155.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 155!",
+  "numero": 155
+ },
+ {
+  "id": "turno_num_156",
+  "file": "turno_num_156.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 156!",
+  "numero": 156
+ },
+ {
+  "id": "turno_num_157",
+  "file": "turno_num_157.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 157!",
+  "numero": 157
+ },
+ {
+  "id": "turno_num_158",
+  "file": "turno_num_158.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 158!",
+  "numero": 158
+ },
+ {
+  "id": "turno_num_159",
+  "file": "turno_num_159.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 159!",
+  "numero": 159
+ },
+ {
+  "id": "turno_num_160",
+  "file": "turno_num_160.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 160!",
+  "numero": 160
+ },
+ {
+  "id": "turno_num_161",
+  "file": "turno_num_161.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 161!",
+  "numero": 161
+ },
+ {
+  "id": "turno_num_162",
+  "file": "turno_num_162.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 162!",
+  "numero": 162
+ },
+ {
+  "id": "turno_num_163",
+  "file": "turno_num_163.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 163!",
+  "numero": 163
+ },
+ {
+  "id": "turno_num_164",
+  "file": "turno_num_164.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 164!",
+  "numero": 164
+ },
+ {
+  "id": "turno_num_165",
+  "file": "turno_num_165.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 165!",
+  "numero": 165
+ },
+ {
+  "id": "turno_num_166",
+  "file": "turno_num_166.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 166!",
+  "numero": 166
+ },
+ {
+  "id": "turno_num_167",
+  "file": "turno_num_167.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 167!",
+  "numero": 167
+ },
+ {
+  "id": "turno_num_168",
+  "file": "turno_num_168.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 168!",
+  "numero": 168
+ },
+ {
+  "id": "turno_num_169",
+  "file": "turno_num_169.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 169!",
+  "numero": 169
+ },
+ {
+  "id": "turno_num_170",
+  "file": "turno_num_170.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 170!",
+  "numero": 170
+ },
+ {
+  "id": "turno_num_171",
+  "file": "turno_num_171.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 171!",
+  "numero": 171
+ },
+ {
+  "id": "turno_num_172",
+  "file": "turno_num_172.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 172!",
+  "numero": 172
+ },
+ {
+  "id": "turno_num_173",
+  "file": "turno_num_173.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 173!",
+  "numero": 173
+ },
+ {
+  "id": "turno_num_174",
+  "file": "turno_num_174.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 174!",
+  "numero": 174
+ },
+ {
+  "id": "turno_num_175",
+  "file": "turno_num_175.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 175!",
+  "numero": 175
+ },
+ {
+  "id": "turno_num_176",
+  "file": "turno_num_176.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 176!",
+  "numero": 176
+ },
+ {
+  "id": "turno_num_177",
+  "file": "turno_num_177.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 177!",
+  "numero": 177
+ },
+ {
+  "id": "turno_num_178",
+  "file": "turno_num_178.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 178!",
+  "numero": 178
+ },
+ {
+  "id": "turno_num_179",
+  "file": "turno_num_179.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 179!",
+  "numero": 179
+ },
+ {
+  "id": "turno_num_180",
+  "file": "turno_num_180.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 180!",
+  "numero": 180
+ },
+ {
+  "id": "turno_num_181",
+  "file": "turno_num_181.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 181!",
+  "numero": 181
+ },
+ {
+  "id": "turno_num_182",
+  "file": "turno_num_182.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 182!",
+  "numero": 182
+ },
+ {
+  "id": "turno_num_183",
+  "file": "turno_num_183.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 183!",
+  "numero": 183
+ },
+ {
+  "id": "turno_num_184",
+  "file": "turno_num_184.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 184!",
+  "numero": 184
+ },
+ {
+  "id": "turno_num_185",
+  "file": "turno_num_185.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 185!",
+  "numero": 185
+ },
+ {
+  "id": "turno_num_186",
+  "file": "turno_num_186.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 186!",
+  "numero": 186
+ },
+ {
+  "id": "turno_num_187",
+  "file": "turno_num_187.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 187!",
+  "numero": 187
+ },
+ {
+  "id": "turno_num_188",
+  "file": "turno_num_188.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 188!",
+  "numero": 188
+ },
+ {
+  "id": "turno_num_189",
+  "file": "turno_num_189.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 189!",
+  "numero": 189
+ },
+ {
+  "id": "turno_num_190",
+  "file": "turno_num_190.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 190!",
+  "numero": 190
+ },
+ {
+  "id": "turno_num_191",
+  "file": "turno_num_191.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 191!",
+  "numero": 191
+ },
+ {
+  "id": "turno_num_192",
+  "file": "turno_num_192.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 192!",
+  "numero": 192
+ },
+ {
+  "id": "turno_num_193",
+  "file": "turno_num_193.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 193!",
+  "numero": 193
+ },
+ {
+  "id": "turno_num_194",
+  "file": "turno_num_194.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 194!",
+  "numero": 194
+ },
+ {
+  "id": "turno_num_195",
+  "file": "turno_num_195.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 195!",
+  "numero": 195
+ },
+ {
+  "id": "turno_num_196",
+  "file": "turno_num_196.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 196!",
+  "numero": 196
+ },
+ {
+  "id": "turno_num_197",
+  "file": "turno_num_197.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 197!",
+  "numero": 197
+ },
+ {
+  "id": "turno_num_198",
+  "file": "turno_num_198.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 198!",
+  "numero": 198
+ },
+ {
+  "id": "turno_num_199",
+  "file": "turno_num_199.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 199!",
+  "numero": 199
+ },
+ {
+  "id": "turno_num_200",
+  "file": "turno_num_200.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 200!",
+  "numero": 200
+ },
+ {
+  "id": "turno_num_201",
+  "file": "turno_num_201.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 201!",
+  "numero": 201
+ },
+ {
+  "id": "turno_num_202",
+  "file": "turno_num_202.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 202!",
+  "numero": 202
+ },
+ {
+  "id": "turno_num_203",
+  "file": "turno_num_203.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 203!",
+  "numero": 203
+ },
+ {
+  "id": "turno_num_204",
+  "file": "turno_num_204.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 204!",
+  "numero": 204
+ },
+ {
+  "id": "turno_num_205",
+  "file": "turno_num_205.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 205!",
+  "numero": 205
+ },
+ {
+  "id": "turno_num_206",
+  "file": "turno_num_206.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 206!",
+  "numero": 206
+ },
+ {
+  "id": "turno_num_207",
+  "file": "turno_num_207.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 207!",
+  "numero": 207
+ },
+ {
+  "id": "turno_num_208",
+  "file": "turno_num_208.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 208!",
+  "numero": 208
+ },
+ {
+  "id": "turno_num_209",
+  "file": "turno_num_209.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 209!",
+  "numero": 209
+ },
+ {
+  "id": "turno_num_210",
+  "file": "turno_num_210.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 210!",
+  "numero": 210
+ },
+ {
+  "id": "turno_num_211",
+  "file": "turno_num_211.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 211!",
+  "numero": 211
+ },
+ {
+  "id": "turno_num_212",
+  "file": "turno_num_212.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 212!",
+  "numero": 212
+ },
+ {
+  "id": "turno_num_213",
+  "file": "turno_num_213.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 213!",
+  "numero": 213
+ },
+ {
+  "id": "turno_num_214",
+  "file": "turno_num_214.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 214!",
+  "numero": 214
+ },
+ {
+  "id": "turno_num_215",
+  "file": "turno_num_215.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 215!",
+  "numero": 215
+ },
+ {
+  "id": "turno_num_216",
+  "file": "turno_num_216.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 216!",
+  "numero": 216
+ },
+ {
+  "id": "turno_num_217",
+  "file": "turno_num_217.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 217!",
+  "numero": 217
+ },
+ {
+  "id": "turno_num_218",
+  "file": "turno_num_218.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 218!",
+  "numero": 218
+ },
+ {
+  "id": "turno_num_219",
+  "file": "turno_num_219.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 219!",
+  "numero": 219
+ },
+ {
+  "id": "turno_num_220",
+  "file": "turno_num_220.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 220!",
+  "numero": 220
+ },
+ {
+  "id": "turno_num_221",
+  "file": "turno_num_221.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 221!",
+  "numero": 221
+ },
+ {
+  "id": "turno_num_222",
+  "file": "turno_num_222.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 222!",
+  "numero": 222
+ },
+ {
+  "id": "turno_num_223",
+  "file": "turno_num_223.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 223!",
+  "numero": 223
+ },
+ {
+  "id": "turno_num_224",
+  "file": "turno_num_224.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 224!",
+  "numero": 224
+ },
+ {
+  "id": "turno_num_225",
+  "file": "turno_num_225.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 225!",
+  "numero": 225
+ },
+ {
+  "id": "turno_num_226",
+  "file": "turno_num_226.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 226!",
+  "numero": 226
+ },
+ {
+  "id": "turno_num_227",
+  "file": "turno_num_227.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 227!",
+  "numero": 227
+ },
+ {
+  "id": "turno_num_228",
+  "file": "turno_num_228.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 228!",
+  "numero": 228
+ },
+ {
+  "id": "turno_num_229",
+  "file": "turno_num_229.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 229!",
+  "numero": 229
+ },
+ {
+  "id": "turno_num_230",
+  "file": "turno_num_230.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 230!",
+  "numero": 230
+ },
+ {
+  "id": "turno_num_231",
+  "file": "turno_num_231.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 231!",
+  "numero": 231
+ },
+ {
+  "id": "turno_num_232",
+  "file": "turno_num_232.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 232!",
+  "numero": 232
+ },
+ {
+  "id": "turno_num_233",
+  "file": "turno_num_233.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 233!",
+  "numero": 233
+ },
+ {
+  "id": "turno_num_234",
+  "file": "turno_num_234.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 234!",
+  "numero": 234
+ },
+ {
+  "id": "turno_num_235",
+  "file": "turno_num_235.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 235!",
+  "numero": 235
+ },
+ {
+  "id": "turno_num_236",
+  "file": "turno_num_236.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 236!",
+  "numero": 236
+ },
+ {
+  "id": "turno_num_237",
+  "file": "turno_num_237.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 237!",
+  "numero": 237
+ },
+ {
+  "id": "turno_num_238",
+  "file": "turno_num_238.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 238!",
+  "numero": 238
+ },
+ {
+  "id": "turno_num_239",
+  "file": "turno_num_239.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 239!",
+  "numero": 239
+ },
+ {
+  "id": "turno_num_240",
+  "file": "turno_num_240.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 240!",
+  "numero": 240
+ },
+ {
+  "id": "turno_num_241",
+  "file": "turno_num_241.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 241!",
+  "numero": 241
+ },
+ {
+  "id": "turno_num_242",
+  "file": "turno_num_242.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 242!",
+  "numero": 242
+ },
+ {
+  "id": "turno_num_243",
+  "file": "turno_num_243.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 243!",
+  "numero": 243
+ },
+ {
+  "id": "turno_num_244",
+  "file": "turno_num_244.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 244!",
+  "numero": 244
+ },
+ {
+  "id": "turno_num_245",
+  "file": "turno_num_245.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 245!",
+  "numero": 245
+ },
+ {
+  "id": "turno_num_246",
+  "file": "turno_num_246.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 246!",
+  "numero": 246
+ },
+ {
+  "id": "turno_num_247",
+  "file": "turno_num_247.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 247!",
+  "numero": 247
+ },
+ {
+  "id": "turno_num_248",
+  "file": "turno_num_248.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 248!",
+  "numero": 248
+ },
+ {
+  "id": "turno_num_249",
+  "file": "turno_num_249.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 249!",
+  "numero": 249
+ },
+ {
+  "id": "turno_num_250",
+  "file": "turno_num_250.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 250!",
+  "numero": 250
+ },
+ {
+  "id": "turno_num_251",
+  "file": "turno_num_251.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 251!",
+  "numero": 251
+ },
+ {
+  "id": "turno_num_252",
+  "file": "turno_num_252.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 252!",
+  "numero": 252
+ },
+ {
+  "id": "turno_num_253",
+  "file": "turno_num_253.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 253!",
+  "numero": 253
+ },
+ {
+  "id": "turno_num_254",
+  "file": "turno_num_254.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 254!",
+  "numero": 254
+ },
+ {
+  "id": "turno_num_255",
+  "file": "turno_num_255.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 255!",
+  "numero": 255
+ },
+ {
+  "id": "turno_num_256",
+  "file": "turno_num_256.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 256!",
+  "numero": 256
+ },
+ {
+  "id": "turno_num_257",
+  "file": "turno_num_257.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 257!",
+  "numero": 257
+ },
+ {
+  "id": "turno_num_258",
+  "file": "turno_num_258.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 258!",
+  "numero": 258
+ },
+ {
+  "id": "turno_num_259",
+  "file": "turno_num_259.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 259!",
+  "numero": 259
+ },
+ {
+  "id": "turno_num_260",
+  "file": "turno_num_260.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 260!",
+  "numero": 260
+ },
+ {
+  "id": "turno_num_261",
+  "file": "turno_num_261.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 261!",
+  "numero": 261
+ },
+ {
+  "id": "turno_num_262",
+  "file": "turno_num_262.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 262!",
+  "numero": 262
+ },
+ {
+  "id": "turno_num_263",
+  "file": "turno_num_263.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 263!",
+  "numero": 263
+ },
+ {
+  "id": "turno_num_264",
+  "file": "turno_num_264.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 264!",
+  "numero": 264
+ },
+ {
+  "id": "turno_num_265",
+  "file": "turno_num_265.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 265!",
+  "numero": 265
+ },
+ {
+  "id": "turno_num_266",
+  "file": "turno_num_266.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 266!",
+  "numero": 266
+ },
+ {
+  "id": "turno_num_267",
+  "file": "turno_num_267.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 267!",
+  "numero": 267
+ },
+ {
+  "id": "turno_num_268",
+  "file": "turno_num_268.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 268!",
+  "numero": 268
+ },
+ {
+  "id": "turno_num_269",
+  "file": "turno_num_269.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 269!",
+  "numero": 269
+ },
+ {
+  "id": "turno_num_270",
+  "file": "turno_num_270.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 270!",
+  "numero": 270
+ },
+ {
+  "id": "turno_num_271",
+  "file": "turno_num_271.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 271!",
+  "numero": 271
+ },
+ {
+  "id": "turno_num_272",
+  "file": "turno_num_272.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 272!",
+  "numero": 272
+ },
+ {
+  "id": "turno_num_273",
+  "file": "turno_num_273.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 273!",
+  "numero": 273
+ },
+ {
+  "id": "turno_num_274",
+  "file": "turno_num_274.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 274!",
+  "numero": 274
+ },
+ {
+  "id": "turno_num_275",
+  "file": "turno_num_275.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 275!",
+  "numero": 275
+ },
+ {
+  "id": "turno_num_276",
+  "file": "turno_num_276.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 276!",
+  "numero": 276
+ },
+ {
+  "id": "turno_num_277",
+  "file": "turno_num_277.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 277!",
+  "numero": 277
+ },
+ {
+  "id": "turno_num_278",
+  "file": "turno_num_278.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 278!",
+  "numero": 278
+ },
+ {
+  "id": "turno_num_279",
+  "file": "turno_num_279.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 279!",
+  "numero": 279
+ },
+ {
+  "id": "turno_num_280",
+  "file": "turno_num_280.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 280!",
+  "numero": 280
+ },
+ {
+  "id": "turno_num_281",
+  "file": "turno_num_281.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 281!",
+  "numero": 281
+ },
+ {
+  "id": "turno_num_282",
+  "file": "turno_num_282.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 282!",
+  "numero": 282
+ },
+ {
+  "id": "turno_num_283",
+  "file": "turno_num_283.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 283!",
+  "numero": 283
+ },
+ {
+  "id": "turno_num_284",
+  "file": "turno_num_284.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 284!",
+  "numero": 284
+ },
+ {
+  "id": "turno_num_285",
+  "file": "turno_num_285.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 285!",
+  "numero": 285
+ },
+ {
+  "id": "turno_num_286",
+  "file": "turno_num_286.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 286!",
+  "numero": 286
+ },
+ {
+  "id": "turno_num_287",
+  "file": "turno_num_287.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 287!",
+  "numero": 287
+ },
+ {
+  "id": "turno_num_288",
+  "file": "turno_num_288.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 288!",
+  "numero": 288
+ },
+ {
+  "id": "turno_num_289",
+  "file": "turno_num_289.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 289!",
+  "numero": 289
+ },
+ {
+  "id": "turno_num_290",
+  "file": "turno_num_290.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 290!",
+  "numero": 290
+ },
+ {
+  "id": "turno_num_291",
+  "file": "turno_num_291.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 291!",
+  "numero": 291
+ },
+ {
+  "id": "turno_num_292",
+  "file": "turno_num_292.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 292!",
+  "numero": 292
+ },
+ {
+  "id": "turno_num_293",
+  "file": "turno_num_293.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 293!",
+  "numero": 293
+ },
+ {
+  "id": "turno_num_294",
+  "file": "turno_num_294.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 294!",
+  "numero": 294
+ },
+ {
+  "id": "turno_num_295",
+  "file": "turno_num_295.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 295!",
+  "numero": 295
+ },
+ {
+  "id": "turno_num_296",
+  "file": "turno_num_296.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 296!",
+  "numero": 296
+ },
+ {
+  "id": "turno_num_297",
+  "file": "turno_num_297.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 297!",
+  "numero": 297
+ },
+ {
+  "id": "turno_num_298",
+  "file": "turno_num_298.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 298!",
+  "numero": 298
+ },
+ {
+  "id": "turno_num_299",
+  "file": "turno_num_299.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 299!",
+  "numero": 299
+ },
+ {
+  "id": "turno_num_300",
+  "file": "turno_num_300.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 300!",
+  "numero": 300
+ },
+ {
+  "id": "turno_num_301",
+  "file": "turno_num_301.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 301!",
+  "numero": 301
+ },
+ {
+  "id": "turno_num_302",
+  "file": "turno_num_302.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 302!",
+  "numero": 302
+ },
+ {
+  "id": "turno_num_303",
+  "file": "turno_num_303.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 303!",
+  "numero": 303
+ },
+ {
+  "id": "turno_num_304",
+  "file": "turno_num_304.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 304!",
+  "numero": 304
+ },
+ {
+  "id": "turno_num_305",
+  "file": "turno_num_305.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 305!",
+  "numero": 305
+ },
+ {
+  "id": "turno_num_306",
+  "file": "turno_num_306.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 306!",
+  "numero": 306
+ },
+ {
+  "id": "turno_num_307",
+  "file": "turno_num_307.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 307!",
+  "numero": 307
+ },
+ {
+  "id": "turno_num_308",
+  "file": "turno_num_308.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 308!",
+  "numero": 308
+ },
+ {
+  "id": "turno_num_309",
+  "file": "turno_num_309.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 309!",
+  "numero": 309
+ },
+ {
+  "id": "turno_num_310",
+  "file": "turno_num_310.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 310!",
+  "numero": 310
+ },
+ {
+  "id": "turno_num_311",
+  "file": "turno_num_311.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 311!",
+  "numero": 311
+ },
+ {
+  "id": "turno_num_312",
+  "file": "turno_num_312.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 312!",
+  "numero": 312
+ },
+ {
+  "id": "turno_num_313",
+  "file": "turno_num_313.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 313!",
+  "numero": 313
+ },
+ {
+  "id": "turno_num_314",
+  "file": "turno_num_314.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 314!",
+  "numero": 314
+ },
+ {
+  "id": "turno_num_315",
+  "file": "turno_num_315.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 315!",
+  "numero": 315
+ },
+ {
+  "id": "turno_num_316",
+  "file": "turno_num_316.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 316!",
+  "numero": 316
+ },
+ {
+  "id": "turno_num_317",
+  "file": "turno_num_317.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 317!",
+  "numero": 317
+ },
+ {
+  "id": "turno_num_318",
+  "file": "turno_num_318.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 318!",
+  "numero": 318
+ },
+ {
+  "id": "turno_num_319",
+  "file": "turno_num_319.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 319!",
+  "numero": 319
+ },
+ {
+  "id": "turno_num_320",
+  "file": "turno_num_320.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 320!",
+  "numero": 320
+ },
+ {
+  "id": "turno_num_321",
+  "file": "turno_num_321.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 321!",
+  "numero": 321
+ },
+ {
+  "id": "turno_num_322",
+  "file": "turno_num_322.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 322!",
+  "numero": 322
+ },
+ {
+  "id": "turno_num_323",
+  "file": "turno_num_323.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 323!",
+  "numero": 323
+ },
+ {
+  "id": "turno_num_324",
+  "file": "turno_num_324.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 324!",
+  "numero": 324
+ },
+ {
+  "id": "turno_num_325",
+  "file": "turno_num_325.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 325!",
+  "numero": 325
+ },
+ {
+  "id": "turno_num_326",
+  "file": "turno_num_326.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 326!",
+  "numero": 326
+ },
+ {
+  "id": "turno_num_327",
+  "file": "turno_num_327.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 327!",
+  "numero": 327
+ },
+ {
+  "id": "turno_num_328",
+  "file": "turno_num_328.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 328!",
+  "numero": 328
+ },
+ {
+  "id": "turno_num_329",
+  "file": "turno_num_329.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 329!",
+  "numero": 329
+ },
+ {
+  "id": "turno_num_330",
+  "file": "turno_num_330.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 330!",
+  "numero": 330
+ },
+ {
+  "id": "turno_num_331",
+  "file": "turno_num_331.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 331!",
+  "numero": 331
+ },
+ {
+  "id": "turno_num_332",
+  "file": "turno_num_332.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 332!",
+  "numero": 332
+ },
+ {
+  "id": "turno_num_333",
+  "file": "turno_num_333.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 333!",
+  "numero": 333
+ },
+ {
+  "id": "turno_num_334",
+  "file": "turno_num_334.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 334!",
+  "numero": 334
+ },
+ {
+  "id": "turno_num_335",
+  "file": "turno_num_335.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 335!",
+  "numero": 335
+ },
+ {
+  "id": "turno_num_336",
+  "file": "turno_num_336.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 336!",
+  "numero": 336
+ },
+ {
+  "id": "turno_num_337",
+  "file": "turno_num_337.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 337!",
+  "numero": 337
+ },
+ {
+  "id": "turno_num_338",
+  "file": "turno_num_338.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 338!",
+  "numero": 338
+ },
+ {
+  "id": "turno_num_339",
+  "file": "turno_num_339.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 339!",
+  "numero": 339
+ },
+ {
+  "id": "turno_num_340",
+  "file": "turno_num_340.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 340!",
+  "numero": 340
+ },
+ {
+  "id": "turno_num_341",
+  "file": "turno_num_341.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 341!",
+  "numero": 341
+ },
+ {
+  "id": "turno_num_342",
+  "file": "turno_num_342.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 342!",
+  "numero": 342
+ },
+ {
+  "id": "turno_num_343",
+  "file": "turno_num_343.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 343!",
+  "numero": 343
+ },
+ {
+  "id": "turno_num_344",
+  "file": "turno_num_344.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 344!",
+  "numero": 344
+ },
+ {
+  "id": "turno_num_345",
+  "file": "turno_num_345.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 345!",
+  "numero": 345
+ },
+ {
+  "id": "turno_num_346",
+  "file": "turno_num_346.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 346!",
+  "numero": 346
+ },
+ {
+  "id": "turno_num_347",
+  "file": "turno_num_347.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 347!",
+  "numero": 347
+ },
+ {
+  "id": "turno_num_348",
+  "file": "turno_num_348.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 348!",
+  "numero": 348
+ },
+ {
+  "id": "turno_num_349",
+  "file": "turno_num_349.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 349!",
+  "numero": 349
+ },
+ {
+  "id": "turno_num_350",
+  "file": "turno_num_350.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 350!",
+  "numero": 350
+ },
+ {
+  "id": "turno_num_351",
+  "file": "turno_num_351.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 351!",
+  "numero": 351
+ },
+ {
+  "id": "turno_num_352",
+  "file": "turno_num_352.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 352!",
+  "numero": 352
+ },
+ {
+  "id": "turno_num_353",
+  "file": "turno_num_353.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 353!",
+  "numero": 353
+ },
+ {
+  "id": "turno_num_354",
+  "file": "turno_num_354.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 354!",
+  "numero": 354
+ },
+ {
+  "id": "turno_num_355",
+  "file": "turno_num_355.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 355!",
+  "numero": 355
+ },
+ {
+  "id": "turno_num_356",
+  "file": "turno_num_356.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 356!",
+  "numero": 356
+ },
+ {
+  "id": "turno_num_357",
+  "file": "turno_num_357.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 357!",
+  "numero": 357
+ },
+ {
+  "id": "turno_num_358",
+  "file": "turno_num_358.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 358!",
+  "numero": 358
+ },
+ {
+  "id": "turno_num_359",
+  "file": "turno_num_359.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 359!",
+  "numero": 359
+ },
+ {
+  "id": "turno_num_360",
+  "file": "turno_num_360.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 360!",
+  "numero": 360
+ },
+ {
+  "id": "turno_num_361",
+  "file": "turno_num_361.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 361!",
+  "numero": 361
+ },
+ {
+  "id": "turno_num_362",
+  "file": "turno_num_362.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 362!",
+  "numero": 362
+ },
+ {
+  "id": "turno_num_363",
+  "file": "turno_num_363.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 363!",
+  "numero": 363
+ },
+ {
+  "id": "turno_num_364",
+  "file": "turno_num_364.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 364!",
+  "numero": 364
+ },
+ {
+  "id": "turno_num_365",
+  "file": "turno_num_365.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 365!",
+  "numero": 365
+ },
+ {
+  "id": "turno_num_366",
+  "file": "turno_num_366.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 366!",
+  "numero": 366
+ },
+ {
+  "id": "turno_num_367",
+  "file": "turno_num_367.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 367!",
+  "numero": 367
+ },
+ {
+  "id": "turno_num_368",
+  "file": "turno_num_368.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 368!",
+  "numero": 368
+ },
+ {
+  "id": "turno_num_369",
+  "file": "turno_num_369.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 369!",
+  "numero": 369
+ },
+ {
+  "id": "turno_num_370",
+  "file": "turno_num_370.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 370!",
+  "numero": 370
+ },
+ {
+  "id": "turno_num_371",
+  "file": "turno_num_371.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 371!",
+  "numero": 371
+ },
+ {
+  "id": "turno_num_372",
+  "file": "turno_num_372.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 372!",
+  "numero": 372
+ },
+ {
+  "id": "turno_num_373",
+  "file": "turno_num_373.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 373!",
+  "numero": 373
+ },
+ {
+  "id": "turno_num_374",
+  "file": "turno_num_374.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 374!",
+  "numero": 374
+ },
+ {
+  "id": "turno_num_375",
+  "file": "turno_num_375.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 375!",
+  "numero": 375
+ },
+ {
+  "id": "turno_num_376",
+  "file": "turno_num_376.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 376!",
+  "numero": 376
+ },
+ {
+  "id": "turno_num_377",
+  "file": "turno_num_377.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 377!",
+  "numero": 377
+ },
+ {
+  "id": "turno_num_378",
+  "file": "turno_num_378.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 378!",
+  "numero": 378
+ },
+ {
+  "id": "turno_num_379",
+  "file": "turno_num_379.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 379!",
+  "numero": 379
+ },
+ {
+  "id": "turno_num_380",
+  "file": "turno_num_380.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 380!",
+  "numero": 380
+ },
+ {
+  "id": "turno_num_381",
+  "file": "turno_num_381.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 381!",
+  "numero": 381
+ },
+ {
+  "id": "turno_num_382",
+  "file": "turno_num_382.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 382!",
+  "numero": 382
+ },
+ {
+  "id": "turno_num_383",
+  "file": "turno_num_383.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 383!",
+  "numero": 383
+ },
+ {
+  "id": "turno_num_384",
+  "file": "turno_num_384.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 384!",
+  "numero": 384
+ },
+ {
+  "id": "turno_num_385",
+  "file": "turno_num_385.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 385!",
+  "numero": 385
+ },
+ {
+  "id": "turno_num_386",
+  "file": "turno_num_386.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 386!",
+  "numero": 386
+ },
+ {
+  "id": "turno_num_387",
+  "file": "turno_num_387.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 387!",
+  "numero": 387
+ },
+ {
+  "id": "turno_num_388",
+  "file": "turno_num_388.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 388!",
+  "numero": 388
+ },
+ {
+  "id": "turno_num_389",
+  "file": "turno_num_389.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 389!",
+  "numero": 389
+ },
+ {
+  "id": "turno_num_390",
+  "file": "turno_num_390.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 390!",
+  "numero": 390
+ },
+ {
+  "id": "turno_num_391",
+  "file": "turno_num_391.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 391!",
+  "numero": 391
+ },
+ {
+  "id": "turno_num_392",
+  "file": "turno_num_392.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 392!",
+  "numero": 392
+ },
+ {
+  "id": "turno_num_393",
+  "file": "turno_num_393.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 393!",
+  "numero": 393
+ },
+ {
+  "id": "turno_num_394",
+  "file": "turno_num_394.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 394!",
+  "numero": 394
+ },
+ {
+  "id": "turno_num_395",
+  "file": "turno_num_395.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 395!",
+  "numero": 395
+ },
+ {
+  "id": "turno_num_396",
+  "file": "turno_num_396.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 396!",
+  "numero": 396
+ },
+ {
+  "id": "turno_num_397",
+  "file": "turno_num_397.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 397!",
+  "numero": 397
+ },
+ {
+  "id": "turno_num_398",
+  "file": "turno_num_398.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 398!",
+  "numero": 398
+ },
+ {
+  "id": "turno_num_399",
+  "file": "turno_num_399.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 399!",
+  "numero": 399
+ },
+ {
+  "id": "turno_num_400",
+  "file": "turno_num_400.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 400!",
+  "numero": 400
+ },
+ {
+  "id": "turno_num_401",
+  "file": "turno_num_401.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 401!",
+  "numero": 401
+ },
+ {
+  "id": "turno_num_402",
+  "file": "turno_num_402.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 402!",
+  "numero": 402
+ },
+ {
+  "id": "turno_num_403",
+  "file": "turno_num_403.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 403!",
+  "numero": 403
+ },
+ {
+  "id": "turno_num_404",
+  "file": "turno_num_404.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 404!",
+  "numero": 404
+ },
+ {
+  "id": "turno_num_405",
+  "file": "turno_num_405.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 405!",
+  "numero": 405
+ },
+ {
+  "id": "turno_num_406",
+  "file": "turno_num_406.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 406!",
+  "numero": 406
+ },
+ {
+  "id": "turno_num_407",
+  "file": "turno_num_407.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 407!",
+  "numero": 407
+ },
+ {
+  "id": "turno_num_408",
+  "file": "turno_num_408.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 408!",
+  "numero": 408
+ },
+ {
+  "id": "turno_num_409",
+  "file": "turno_num_409.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 409!",
+  "numero": 409
+ },
+ {
+  "id": "turno_num_410",
+  "file": "turno_num_410.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 410!",
+  "numero": 410
+ },
+ {
+  "id": "turno_num_411",
+  "file": "turno_num_411.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 411!",
+  "numero": 411
+ },
+ {
+  "id": "turno_num_412",
+  "file": "turno_num_412.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 412!",
+  "numero": 412
+ },
+ {
+  "id": "turno_num_413",
+  "file": "turno_num_413.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 413!",
+  "numero": 413
+ },
+ {
+  "id": "turno_num_414",
+  "file": "turno_num_414.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 414!",
+  "numero": 414
+ },
+ {
+  "id": "turno_num_415",
+  "file": "turno_num_415.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 415!",
+  "numero": 415
+ },
+ {
+  "id": "turno_num_416",
+  "file": "turno_num_416.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 416!",
+  "numero": 416
+ },
+ {
+  "id": "turno_num_417",
+  "file": "turno_num_417.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 417!",
+  "numero": 417
+ },
+ {
+  "id": "turno_num_418",
+  "file": "turno_num_418.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 418!",
+  "numero": 418
+ },
+ {
+  "id": "turno_num_419",
+  "file": "turno_num_419.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 419!",
+  "numero": 419
+ },
+ {
+  "id": "turno_num_420",
+  "file": "turno_num_420.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 420!",
+  "numero": 420
+ },
+ {
+  "id": "turno_num_421",
+  "file": "turno_num_421.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 421!",
+  "numero": 421
+ },
+ {
+  "id": "turno_num_422",
+  "file": "turno_num_422.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 422!",
+  "numero": 422
+ },
+ {
+  "id": "turno_num_423",
+  "file": "turno_num_423.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 423!",
+  "numero": 423
+ },
+ {
+  "id": "turno_num_424",
+  "file": "turno_num_424.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 424!",
+  "numero": 424
+ },
+ {
+  "id": "turno_num_425",
+  "file": "turno_num_425.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 425!",
+  "numero": 425
+ },
+ {
+  "id": "turno_num_426",
+  "file": "turno_num_426.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 426!",
+  "numero": 426
+ },
+ {
+  "id": "turno_num_427",
+  "file": "turno_num_427.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 427!",
+  "numero": 427
+ },
+ {
+  "id": "turno_num_428",
+  "file": "turno_num_428.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 428!",
+  "numero": 428
+ },
+ {
+  "id": "turno_num_429",
+  "file": "turno_num_429.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 429!",
+  "numero": 429
+ },
+ {
+  "id": "turno_num_430",
+  "file": "turno_num_430.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 430!",
+  "numero": 430
+ },
+ {
+  "id": "turno_num_431",
+  "file": "turno_num_431.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 431!",
+  "numero": 431
+ },
+ {
+  "id": "turno_num_432",
+  "file": "turno_num_432.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 432!",
+  "numero": 432
+ },
+ {
+  "id": "turno_num_433",
+  "file": "turno_num_433.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 433!",
+  "numero": 433
+ },
+ {
+  "id": "turno_num_434",
+  "file": "turno_num_434.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 434!",
+  "numero": 434
+ },
+ {
+  "id": "turno_num_435",
+  "file": "turno_num_435.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 435!",
+  "numero": 435
+ },
+ {
+  "id": "turno_num_436",
+  "file": "turno_num_436.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 436!",
+  "numero": 436
+ },
+ {
+  "id": "turno_num_437",
+  "file": "turno_num_437.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 437!",
+  "numero": 437
+ },
+ {
+  "id": "turno_num_438",
+  "file": "turno_num_438.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 438!",
+  "numero": 438
+ },
+ {
+  "id": "turno_num_439",
+  "file": "turno_num_439.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 439!",
+  "numero": 439
+ },
+ {
+  "id": "turno_num_440",
+  "file": "turno_num_440.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 440!",
+  "numero": 440
+ },
+ {
+  "id": "turno_num_441",
+  "file": "turno_num_441.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 441!",
+  "numero": 441
+ },
+ {
+  "id": "turno_num_442",
+  "file": "turno_num_442.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 442!",
+  "numero": 442
+ },
+ {
+  "id": "turno_num_443",
+  "file": "turno_num_443.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 443!",
+  "numero": 443
+ },
+ {
+  "id": "turno_num_444",
+  "file": "turno_num_444.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 444!",
+  "numero": 444
+ },
+ {
+  "id": "turno_num_445",
+  "file": "turno_num_445.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 445!",
+  "numero": 445
+ },
+ {
+  "id": "turno_num_446",
+  "file": "turno_num_446.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 446!",
+  "numero": 446
+ },
+ {
+  "id": "turno_num_447",
+  "file": "turno_num_447.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 447!",
+  "numero": 447
+ },
+ {
+  "id": "turno_num_448",
+  "file": "turno_num_448.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 448!",
+  "numero": 448
+ },
+ {
+  "id": "turno_num_449",
+  "file": "turno_num_449.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 449!",
+  "numero": 449
+ },
+ {
+  "id": "turno_num_450",
+  "file": "turno_num_450.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 450!",
+  "numero": 450
+ },
+ {
+  "id": "turno_num_451",
+  "file": "turno_num_451.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 451!",
+  "numero": 451
+ },
+ {
+  "id": "turno_num_452",
+  "file": "turno_num_452.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 452!",
+  "numero": 452
+ },
+ {
+  "id": "turno_num_453",
+  "file": "turno_num_453.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 453!",
+  "numero": 453
+ },
+ {
+  "id": "turno_num_454",
+  "file": "turno_num_454.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 454!",
+  "numero": 454
+ },
+ {
+  "id": "turno_num_455",
+  "file": "turno_num_455.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 455!",
+  "numero": 455
+ },
+ {
+  "id": "turno_num_456",
+  "file": "turno_num_456.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 456!",
+  "numero": 456
+ },
+ {
+  "id": "turno_num_457",
+  "file": "turno_num_457.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 457!",
+  "numero": 457
+ },
+ {
+  "id": "turno_num_458",
+  "file": "turno_num_458.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 458!",
+  "numero": 458
+ },
+ {
+  "id": "turno_num_459",
+  "file": "turno_num_459.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 459!",
+  "numero": 459
+ },
+ {
+  "id": "turno_num_460",
+  "file": "turno_num_460.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 460!",
+  "numero": 460
+ },
+ {
+  "id": "turno_num_461",
+  "file": "turno_num_461.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 461!",
+  "numero": 461
+ },
+ {
+  "id": "turno_num_462",
+  "file": "turno_num_462.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 462!",
+  "numero": 462
+ },
+ {
+  "id": "turno_num_463",
+  "file": "turno_num_463.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 463!",
+  "numero": 463
+ },
+ {
+  "id": "turno_num_464",
+  "file": "turno_num_464.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 464!",
+  "numero": 464
+ },
+ {
+  "id": "turno_num_465",
+  "file": "turno_num_465.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 465!",
+  "numero": 465
+ },
+ {
+  "id": "turno_num_466",
+  "file": "turno_num_466.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 466!",
+  "numero": 466
+ },
+ {
+  "id": "turno_num_467",
+  "file": "turno_num_467.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 467!",
+  "numero": 467
+ },
+ {
+  "id": "turno_num_468",
+  "file": "turno_num_468.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 468!",
+  "numero": 468
+ },
+ {
+  "id": "turno_num_469",
+  "file": "turno_num_469.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 469!",
+  "numero": 469
+ },
+ {
+  "id": "turno_num_470",
+  "file": "turno_num_470.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 470!",
+  "numero": 470
+ },
+ {
+  "id": "turno_num_471",
+  "file": "turno_num_471.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 471!",
+  "numero": 471
+ },
+ {
+  "id": "turno_num_472",
+  "file": "turno_num_472.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 472!",
+  "numero": 472
+ },
+ {
+  "id": "turno_num_473",
+  "file": "turno_num_473.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 473!",
+  "numero": 473
+ },
+ {
+  "id": "turno_num_474",
+  "file": "turno_num_474.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 474!",
+  "numero": 474
+ },
+ {
+  "id": "turno_num_475",
+  "file": "turno_num_475.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 475!",
+  "numero": 475
+ },
+ {
+  "id": "turno_num_476",
+  "file": "turno_num_476.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 476!",
+  "numero": 476
+ },
+ {
+  "id": "turno_num_477",
+  "file": "turno_num_477.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 477!",
+  "numero": 477
+ },
+ {
+  "id": "turno_num_478",
+  "file": "turno_num_478.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 478!",
+  "numero": 478
+ },
+ {
+  "id": "turno_num_479",
+  "file": "turno_num_479.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 479!",
+  "numero": 479
+ },
+ {
+  "id": "turno_num_480",
+  "file": "turno_num_480.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 480!",
+  "numero": 480
+ },
+ {
+  "id": "turno_num_481",
+  "file": "turno_num_481.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 481!",
+  "numero": 481
+ },
+ {
+  "id": "turno_num_482",
+  "file": "turno_num_482.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 482!",
+  "numero": 482
+ },
+ {
+  "id": "turno_num_483",
+  "file": "turno_num_483.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 483!",
+  "numero": 483
+ },
+ {
+  "id": "turno_num_484",
+  "file": "turno_num_484.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 484!",
+  "numero": 484
+ },
+ {
+  "id": "turno_num_485",
+  "file": "turno_num_485.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 485!",
+  "numero": 485
+ },
+ {
+  "id": "turno_num_486",
+  "file": "turno_num_486.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 486!",
+  "numero": 486
+ },
+ {
+  "id": "turno_num_487",
+  "file": "turno_num_487.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 487!",
+  "numero": 487
+ },
+ {
+  "id": "turno_num_488",
+  "file": "turno_num_488.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 488!",
+  "numero": 488
+ },
+ {
+  "id": "turno_num_489",
+  "file": "turno_num_489.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 489!",
+  "numero": 489
+ },
+ {
+  "id": "turno_num_490",
+  "file": "turno_num_490.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 490!",
+  "numero": 490
+ },
+ {
+  "id": "turno_num_491",
+  "file": "turno_num_491.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 491!",
+  "numero": 491
+ },
+ {
+  "id": "turno_num_492",
+  "file": "turno_num_492.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 492!",
+  "numero": 492
+ },
+ {
+  "id": "turno_num_493",
+  "file": "turno_num_493.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 493!",
+  "numero": 493
+ },
+ {
+  "id": "turno_num_494",
+  "file": "turno_num_494.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 494!",
+  "numero": 494
+ },
+ {
+  "id": "turno_num_495",
+  "file": "turno_num_495.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 495!",
+  "numero": 495
+ },
+ {
+  "id": "turno_num_496",
+  "file": "turno_num_496.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 496!",
+  "numero": 496
+ },
+ {
+  "id": "turno_num_497",
+  "file": "turno_num_497.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 497!",
+  "numero": 497
+ },
+ {
+  "id": "turno_num_498",
+  "file": "turno_num_498.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 498!",
+  "numero": 498
+ },
+ {
+  "id": "turno_num_499",
+  "file": "turno_num_499.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 499!",
+  "numero": 499
+ },
+ {
+  "id": "turno_num_500",
+  "file": "turno_num_500.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 500!",
+  "numero": 500
+ },
+ {
+  "id": "turno_num_501",
+  "file": "turno_num_501.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 501!",
+  "numero": 501
+ },
+ {
+  "id": "turno_num_502",
+  "file": "turno_num_502.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 502!",
+  "numero": 502
+ },
+ {
+  "id": "turno_num_503",
+  "file": "turno_num_503.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 503!",
+  "numero": 503
+ },
+ {
+  "id": "turno_num_504",
+  "file": "turno_num_504.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 504!",
+  "numero": 504
+ },
+ {
+  "id": "turno_num_505",
+  "file": "turno_num_505.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 505!",
+  "numero": 505
+ },
+ {
+  "id": "turno_num_506",
+  "file": "turno_num_506.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 506!",
+  "numero": 506
+ },
+ {
+  "id": "turno_num_507",
+  "file": "turno_num_507.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 507!",
+  "numero": 507
+ },
+ {
+  "id": "turno_num_508",
+  "file": "turno_num_508.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 508!",
+  "numero": 508
+ },
+ {
+  "id": "turno_num_509",
+  "file": "turno_num_509.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 509!",
+  "numero": 509
+ },
+ {
+  "id": "turno_num_510",
+  "file": "turno_num_510.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 510!",
+  "numero": 510
+ },
+ {
+  "id": "turno_num_511",
+  "file": "turno_num_511.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 511!",
+  "numero": 511
+ },
+ {
+  "id": "turno_num_512",
+  "file": "turno_num_512.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 512!",
+  "numero": 512
+ },
+ {
+  "id": "turno_num_513",
+  "file": "turno_num_513.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 513!",
+  "numero": 513
+ },
+ {
+  "id": "turno_num_514",
+  "file": "turno_num_514.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 514!",
+  "numero": 514
+ },
+ {
+  "id": "turno_num_515",
+  "file": "turno_num_515.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 515!",
+  "numero": 515
+ },
+ {
+  "id": "turno_num_516",
+  "file": "turno_num_516.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 516!",
+  "numero": 516
+ },
+ {
+  "id": "turno_num_517",
+  "file": "turno_num_517.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 517!",
+  "numero": 517
+ },
+ {
+  "id": "turno_num_518",
+  "file": "turno_num_518.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 518!",
+  "numero": 518
+ },
+ {
+  "id": "turno_num_519",
+  "file": "turno_num_519.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 519!",
+  "numero": 519
+ },
+ {
+  "id": "turno_num_520",
+  "file": "turno_num_520.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 520!",
+  "numero": 520
+ },
+ {
+  "id": "turno_num_521",
+  "file": "turno_num_521.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 521!",
+  "numero": 521
+ },
+ {
+  "id": "turno_num_522",
+  "file": "turno_num_522.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 522!",
+  "numero": 522
+ },
+ {
+  "id": "turno_num_523",
+  "file": "turno_num_523.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 523!",
+  "numero": 523
+ },
+ {
+  "id": "turno_num_524",
+  "file": "turno_num_524.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 524!",
+  "numero": 524
+ },
+ {
+  "id": "turno_num_525",
+  "file": "turno_num_525.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 525!",
+  "numero": 525
+ },
+ {
+  "id": "turno_num_526",
+  "file": "turno_num_526.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 526!",
+  "numero": 526
+ },
+ {
+  "id": "turno_num_527",
+  "file": "turno_num_527.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 527!",
+  "numero": 527
+ },
+ {
+  "id": "turno_num_528",
+  "file": "turno_num_528.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 528!",
+  "numero": 528
+ },
+ {
+  "id": "turno_num_529",
+  "file": "turno_num_529.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 529!",
+  "numero": 529
+ },
+ {
+  "id": "turno_num_530",
+  "file": "turno_num_530.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 530!",
+  "numero": 530
+ },
+ {
+  "id": "turno_num_531",
+  "file": "turno_num_531.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 531!",
+  "numero": 531
+ },
+ {
+  "id": "turno_num_532",
+  "file": "turno_num_532.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 532!",
+  "numero": 532
+ },
+ {
+  "id": "turno_num_533",
+  "file": "turno_num_533.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 533!",
+  "numero": 533
+ },
+ {
+  "id": "turno_num_534",
+  "file": "turno_num_534.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 534!",
+  "numero": 534
+ },
+ {
+  "id": "turno_num_535",
+  "file": "turno_num_535.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 535!",
+  "numero": 535
+ },
+ {
+  "id": "turno_num_536",
+  "file": "turno_num_536.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 536!",
+  "numero": 536
+ },
+ {
+  "id": "turno_num_537",
+  "file": "turno_num_537.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 537!",
+  "numero": 537
+ },
+ {
+  "id": "turno_num_538",
+  "file": "turno_num_538.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 538!",
+  "numero": 538
+ },
+ {
+  "id": "turno_num_539",
+  "file": "turno_num_539.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 539!",
+  "numero": 539
+ },
+ {
+  "id": "turno_num_540",
+  "file": "turno_num_540.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 540!",
+  "numero": 540
+ },
+ {
+  "id": "turno_num_541",
+  "file": "turno_num_541.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 541!",
+  "numero": 541
+ },
+ {
+  "id": "turno_num_542",
+  "file": "turno_num_542.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 542!",
+  "numero": 542
+ },
+ {
+  "id": "turno_num_543",
+  "file": "turno_num_543.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 543!",
+  "numero": 543
+ },
+ {
+  "id": "turno_num_544",
+  "file": "turno_num_544.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 544!",
+  "numero": 544
+ },
+ {
+  "id": "turno_num_545",
+  "file": "turno_num_545.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 545!",
+  "numero": 545
+ },
+ {
+  "id": "turno_num_546",
+  "file": "turno_num_546.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 546!",
+  "numero": 546
+ },
+ {
+  "id": "turno_num_547",
+  "file": "turno_num_547.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 547!",
+  "numero": 547
+ },
+ {
+  "id": "turno_num_548",
+  "file": "turno_num_548.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 548!",
+  "numero": 548
+ },
+ {
+  "id": "turno_num_549",
+  "file": "turno_num_549.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 549!",
+  "numero": 549
+ },
+ {
+  "id": "turno_num_550",
+  "file": "turno_num_550.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 550!",
+  "numero": 550
+ },
+ {
+  "id": "turno_num_551",
+  "file": "turno_num_551.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 551!",
+  "numero": 551
+ },
+ {
+  "id": "turno_num_552",
+  "file": "turno_num_552.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 552!",
+  "numero": 552
+ },
+ {
+  "id": "turno_num_553",
+  "file": "turno_num_553.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 553!",
+  "numero": 553
+ },
+ {
+  "id": "turno_num_554",
+  "file": "turno_num_554.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 554!",
+  "numero": 554
+ },
+ {
+  "id": "turno_num_555",
+  "file": "turno_num_555.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 555!",
+  "numero": 555
+ },
+ {
+  "id": "turno_num_556",
+  "file": "turno_num_556.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 556!",
+  "numero": 556
+ },
+ {
+  "id": "turno_num_557",
+  "file": "turno_num_557.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 557!",
+  "numero": 557
+ },
+ {
+  "id": "turno_num_558",
+  "file": "turno_num_558.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 558!",
+  "numero": 558
+ },
+ {
+  "id": "turno_num_559",
+  "file": "turno_num_559.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 559!",
+  "numero": 559
+ },
+ {
+  "id": "turno_num_560",
+  "file": "turno_num_560.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 560!",
+  "numero": 560
+ },
+ {
+  "id": "turno_num_561",
+  "file": "turno_num_561.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 561!",
+  "numero": 561
+ },
+ {
+  "id": "turno_num_562",
+  "file": "turno_num_562.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 562!",
+  "numero": 562
+ },
+ {
+  "id": "turno_num_563",
+  "file": "turno_num_563.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 563!",
+  "numero": 563
+ },
+ {
+  "id": "turno_num_564",
+  "file": "turno_num_564.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 564!",
+  "numero": 564
+ },
+ {
+  "id": "turno_num_565",
+  "file": "turno_num_565.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 565!",
+  "numero": 565
+ },
+ {
+  "id": "turno_num_566",
+  "file": "turno_num_566.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 566!",
+  "numero": 566
+ },
+ {
+  "id": "turno_num_567",
+  "file": "turno_num_567.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 567!",
+  "numero": 567
+ },
+ {
+  "id": "turno_num_568",
+  "file": "turno_num_568.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 568!",
+  "numero": 568
+ },
+ {
+  "id": "turno_num_569",
+  "file": "turno_num_569.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 569!",
+  "numero": 569
+ },
+ {
+  "id": "turno_num_570",
+  "file": "turno_num_570.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 570!",
+  "numero": 570
+ },
+ {
+  "id": "turno_num_571",
+  "file": "turno_num_571.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 571!",
+  "numero": 571
+ },
+ {
+  "id": "turno_num_572",
+  "file": "turno_num_572.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 572!",
+  "numero": 572
+ },
+ {
+  "id": "turno_num_573",
+  "file": "turno_num_573.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 573!",
+  "numero": 573
+ },
+ {
+  "id": "turno_num_574",
+  "file": "turno_num_574.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 574!",
+  "numero": 574
+ },
+ {
+  "id": "turno_num_575",
+  "file": "turno_num_575.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 575!",
+  "numero": 575
+ },
+ {
+  "id": "turno_num_576",
+  "file": "turno_num_576.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 576!",
+  "numero": 576
+ },
+ {
+  "id": "turno_num_577",
+  "file": "turno_num_577.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 577!",
+  "numero": 577
+ },
+ {
+  "id": "turno_num_578",
+  "file": "turno_num_578.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 578!",
+  "numero": 578
+ },
+ {
+  "id": "turno_num_579",
+  "file": "turno_num_579.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 579!",
+  "numero": 579
+ },
+ {
+  "id": "turno_num_580",
+  "file": "turno_num_580.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 580!",
+  "numero": 580
+ },
+ {
+  "id": "turno_num_581",
+  "file": "turno_num_581.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 581!",
+  "numero": 581
+ },
+ {
+  "id": "turno_num_582",
+  "file": "turno_num_582.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 582!",
+  "numero": 582
+ },
+ {
+  "id": "turno_num_583",
+  "file": "turno_num_583.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 583!",
+  "numero": 583
+ },
+ {
+  "id": "turno_num_584",
+  "file": "turno_num_584.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 584!",
+  "numero": 584
+ },
+ {
+  "id": "turno_num_585",
+  "file": "turno_num_585.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 585!",
+  "numero": 585
+ },
+ {
+  "id": "turno_num_586",
+  "file": "turno_num_586.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 586!",
+  "numero": 586
+ },
+ {
+  "id": "turno_num_587",
+  "file": "turno_num_587.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 587!",
+  "numero": 587
+ },
+ {
+  "id": "turno_num_588",
+  "file": "turno_num_588.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 588!",
+  "numero": 588
+ },
+ {
+  "id": "turno_num_589",
+  "file": "turno_num_589.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 589!",
+  "numero": 589
+ },
+ {
+  "id": "turno_num_590",
+  "file": "turno_num_590.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 590!",
+  "numero": 590
+ },
+ {
+  "id": "turno_num_591",
+  "file": "turno_num_591.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 591!",
+  "numero": 591
+ },
+ {
+  "id": "turno_num_592",
+  "file": "turno_num_592.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 592!",
+  "numero": 592
+ },
+ {
+  "id": "turno_num_593",
+  "file": "turno_num_593.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 593!",
+  "numero": 593
+ },
+ {
+  "id": "turno_num_594",
+  "file": "turno_num_594.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 594!",
+  "numero": 594
+ },
+ {
+  "id": "turno_num_595",
+  "file": "turno_num_595.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 595!",
+  "numero": 595
+ },
+ {
+  "id": "turno_num_596",
+  "file": "turno_num_596.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 596!",
+  "numero": 596
+ },
+ {
+  "id": "turno_num_597",
+  "file": "turno_num_597.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 597!",
+  "numero": 597
+ },
+ {
+  "id": "turno_num_598",
+  "file": "turno_num_598.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 598!",
+  "numero": 598
+ },
+ {
+  "id": "turno_num_599",
+  "file": "turno_num_599.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 599!",
+  "numero": 599
+ },
+ {
+  "id": "turno_num_600",
+  "file": "turno_num_600.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 600!",
+  "numero": 600
+ },
+ {
+  "id": "turno_num_601",
+  "file": "turno_num_601.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 601!",
+  "numero": 601
+ },
+ {
+  "id": "turno_num_602",
+  "file": "turno_num_602.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 602!",
+  "numero": 602
+ },
+ {
+  "id": "turno_num_603",
+  "file": "turno_num_603.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 603!",
+  "numero": 603
+ },
+ {
+  "id": "turno_num_604",
+  "file": "turno_num_604.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 604!",
+  "numero": 604
+ },
+ {
+  "id": "turno_num_605",
+  "file": "turno_num_605.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 605!",
+  "numero": 605
+ },
+ {
+  "id": "turno_num_606",
+  "file": "turno_num_606.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 606!",
+  "numero": 606
+ },
+ {
+  "id": "turno_num_607",
+  "file": "turno_num_607.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 607!",
+  "numero": 607
+ },
+ {
+  "id": "turno_num_608",
+  "file": "turno_num_608.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 608!",
+  "numero": 608
+ },
+ {
+  "id": "turno_num_609",
+  "file": "turno_num_609.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 609!",
+  "numero": 609
+ },
+ {
+  "id": "turno_num_610",
+  "file": "turno_num_610.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 610!",
+  "numero": 610
+ },
+ {
+  "id": "turno_num_611",
+  "file": "turno_num_611.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 611!",
+  "numero": 611
+ },
+ {
+  "id": "turno_num_612",
+  "file": "turno_num_612.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 612!",
+  "numero": 612
+ },
+ {
+  "id": "turno_num_613",
+  "file": "turno_num_613.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 613!",
+  "numero": 613
+ },
+ {
+  "id": "turno_num_614",
+  "file": "turno_num_614.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 614!",
+  "numero": 614
+ },
+ {
+  "id": "turno_num_615",
+  "file": "turno_num_615.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 615!",
+  "numero": 615
+ },
+ {
+  "id": "turno_num_616",
+  "file": "turno_num_616.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 616!",
+  "numero": 616
+ },
+ {
+  "id": "turno_num_617",
+  "file": "turno_num_617.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 617!",
+  "numero": 617
+ },
+ {
+  "id": "turno_num_618",
+  "file": "turno_num_618.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 618!",
+  "numero": 618
+ },
+ {
+  "id": "turno_num_619",
+  "file": "turno_num_619.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 619!",
+  "numero": 619
+ },
+ {
+  "id": "turno_num_620",
+  "file": "turno_num_620.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 620!",
+  "numero": 620
+ },
+ {
+  "id": "turno_num_621",
+  "file": "turno_num_621.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 621!",
+  "numero": 621
+ },
+ {
+  "id": "turno_num_622",
+  "file": "turno_num_622.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 622!",
+  "numero": 622
+ },
+ {
+  "id": "turno_num_623",
+  "file": "turno_num_623.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 623!",
+  "numero": 623
+ },
+ {
+  "id": "turno_num_624",
+  "file": "turno_num_624.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 624!",
+  "numero": 624
+ },
+ {
+  "id": "turno_num_625",
+  "file": "turno_num_625.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 625!",
+  "numero": 625
+ },
+ {
+  "id": "turno_num_626",
+  "file": "turno_num_626.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 626!",
+  "numero": 626
+ },
+ {
+  "id": "turno_num_627",
+  "file": "turno_num_627.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 627!",
+  "numero": 627
+ },
+ {
+  "id": "turno_num_628",
+  "file": "turno_num_628.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 628!",
+  "numero": 628
+ },
+ {
+  "id": "turno_num_629",
+  "file": "turno_num_629.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 629!",
+  "numero": 629
+ },
+ {
+  "id": "turno_num_630",
+  "file": "turno_num_630.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 630!",
+  "numero": 630
+ },
+ {
+  "id": "turno_num_631",
+  "file": "turno_num_631.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 631!",
+  "numero": 631
+ },
+ {
+  "id": "turno_num_632",
+  "file": "turno_num_632.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 632!",
+  "numero": 632
+ },
+ {
+  "id": "turno_num_633",
+  "file": "turno_num_633.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 633!",
+  "numero": 633
+ },
+ {
+  "id": "turno_num_634",
+  "file": "turno_num_634.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 634!",
+  "numero": 634
+ },
+ {
+  "id": "turno_num_635",
+  "file": "turno_num_635.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 635!",
+  "numero": 635
+ },
+ {
+  "id": "turno_num_636",
+  "file": "turno_num_636.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 636!",
+  "numero": 636
+ },
+ {
+  "id": "turno_num_637",
+  "file": "turno_num_637.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 637!",
+  "numero": 637
+ },
+ {
+  "id": "turno_num_638",
+  "file": "turno_num_638.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 638!",
+  "numero": 638
+ },
+ {
+  "id": "turno_num_639",
+  "file": "turno_num_639.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 639!",
+  "numero": 639
+ },
+ {
+  "id": "turno_num_640",
+  "file": "turno_num_640.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 640!",
+  "numero": 640
+ },
+ {
+  "id": "turno_num_641",
+  "file": "turno_num_641.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 641!",
+  "numero": 641
+ },
+ {
+  "id": "turno_num_642",
+  "file": "turno_num_642.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 642!",
+  "numero": 642
+ },
+ {
+  "id": "turno_num_643",
+  "file": "turno_num_643.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 643!",
+  "numero": 643
+ },
+ {
+  "id": "turno_num_644",
+  "file": "turno_num_644.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 644!",
+  "numero": 644
+ },
+ {
+  "id": "turno_num_645",
+  "file": "turno_num_645.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 645!",
+  "numero": 645
+ },
+ {
+  "id": "turno_num_646",
+  "file": "turno_num_646.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 646!",
+  "numero": 646
+ },
+ {
+  "id": "turno_num_647",
+  "file": "turno_num_647.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 647!",
+  "numero": 647
+ },
+ {
+  "id": "turno_num_648",
+  "file": "turno_num_648.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 648!",
+  "numero": 648
+ },
+ {
+  "id": "turno_num_649",
+  "file": "turno_num_649.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 649!",
+  "numero": 649
+ },
+ {
+  "id": "turno_num_650",
+  "file": "turno_num_650.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 650!",
+  "numero": 650
+ },
+ {
+  "id": "turno_num_651",
+  "file": "turno_num_651.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 651!",
+  "numero": 651
+ },
+ {
+  "id": "turno_num_652",
+  "file": "turno_num_652.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 652!",
+  "numero": 652
+ },
+ {
+  "id": "turno_num_653",
+  "file": "turno_num_653.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 653!",
+  "numero": 653
+ },
+ {
+  "id": "turno_num_654",
+  "file": "turno_num_654.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 654!",
+  "numero": 654
+ },
+ {
+  "id": "turno_num_655",
+  "file": "turno_num_655.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 655!",
+  "numero": 655
+ },
+ {
+  "id": "turno_num_656",
+  "file": "turno_num_656.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 656!",
+  "numero": 656
+ },
+ {
+  "id": "turno_num_657",
+  "file": "turno_num_657.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 657!",
+  "numero": 657
+ },
+ {
+  "id": "turno_num_658",
+  "file": "turno_num_658.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 658!",
+  "numero": 658
+ },
+ {
+  "id": "turno_num_659",
+  "file": "turno_num_659.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 659!",
+  "numero": 659
+ },
+ {
+  "id": "turno_num_660",
+  "file": "turno_num_660.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 660!",
+  "numero": 660
+ },
+ {
+  "id": "turno_num_661",
+  "file": "turno_num_661.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 661!",
+  "numero": 661
+ },
+ {
+  "id": "turno_num_662",
+  "file": "turno_num_662.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 662!",
+  "numero": 662
+ },
+ {
+  "id": "turno_num_663",
+  "file": "turno_num_663.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 663!",
+  "numero": 663
+ },
+ {
+  "id": "turno_num_664",
+  "file": "turno_num_664.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 664!",
+  "numero": 664
+ },
+ {
+  "id": "turno_num_665",
+  "file": "turno_num_665.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 665!",
+  "numero": 665
+ },
+ {
+  "id": "turno_num_666",
+  "file": "turno_num_666.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 666!",
+  "numero": 666
+ },
+ {
+  "id": "turno_num_667",
+  "file": "turno_num_667.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 667!",
+  "numero": 667
+ },
+ {
+  "id": "turno_num_668",
+  "file": "turno_num_668.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 668!",
+  "numero": 668
+ },
+ {
+  "id": "turno_num_669",
+  "file": "turno_num_669.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 669!",
+  "numero": 669
+ },
+ {
+  "id": "turno_num_670",
+  "file": "turno_num_670.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 670!",
+  "numero": 670
+ },
+ {
+  "id": "turno_num_671",
+  "file": "turno_num_671.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 671!",
+  "numero": 671
+ },
+ {
+  "id": "turno_num_672",
+  "file": "turno_num_672.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 672!",
+  "numero": 672
+ },
+ {
+  "id": "turno_num_673",
+  "file": "turno_num_673.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 673!",
+  "numero": 673
+ },
+ {
+  "id": "turno_num_674",
+  "file": "turno_num_674.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 674!",
+  "numero": 674
+ },
+ {
+  "id": "turno_num_675",
+  "file": "turno_num_675.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 675!",
+  "numero": 675
+ },
+ {
+  "id": "turno_num_676",
+  "file": "turno_num_676.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 676!",
+  "numero": 676
+ },
+ {
+  "id": "turno_num_677",
+  "file": "turno_num_677.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 677!",
+  "numero": 677
+ },
+ {
+  "id": "turno_num_678",
+  "file": "turno_num_678.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 678!",
+  "numero": 678
+ },
+ {
+  "id": "turno_num_679",
+  "file": "turno_num_679.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 679!",
+  "numero": 679
+ },
+ {
+  "id": "turno_num_680",
+  "file": "turno_num_680.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 680!",
+  "numero": 680
+ },
+ {
+  "id": "turno_num_681",
+  "file": "turno_num_681.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 681!",
+  "numero": 681
+ },
+ {
+  "id": "turno_num_682",
+  "file": "turno_num_682.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 682!",
+  "numero": 682
+ },
+ {
+  "id": "turno_num_683",
+  "file": "turno_num_683.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 683!",
+  "numero": 683
+ },
+ {
+  "id": "turno_num_684",
+  "file": "turno_num_684.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 684!",
+  "numero": 684
+ },
+ {
+  "id": "turno_num_685",
+  "file": "turno_num_685.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 685!",
+  "numero": 685
+ },
+ {
+  "id": "turno_num_686",
+  "file": "turno_num_686.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 686!",
+  "numero": 686
+ },
+ {
+  "id": "turno_num_687",
+  "file": "turno_num_687.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 687!",
+  "numero": 687
+ },
+ {
+  "id": "turno_num_688",
+  "file": "turno_num_688.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 688!",
+  "numero": 688
+ },
+ {
+  "id": "turno_num_689",
+  "file": "turno_num_689.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 689!",
+  "numero": 689
+ },
+ {
+  "id": "turno_num_690",
+  "file": "turno_num_690.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 690!",
+  "numero": 690
+ },
+ {
+  "id": "turno_num_691",
+  "file": "turno_num_691.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 691!",
+  "numero": 691
+ },
+ {
+  "id": "turno_num_692",
+  "file": "turno_num_692.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 692!",
+  "numero": 692
+ },
+ {
+  "id": "turno_num_693",
+  "file": "turno_num_693.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 693!",
+  "numero": 693
+ },
+ {
+  "id": "turno_num_694",
+  "file": "turno_num_694.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 694!",
+  "numero": 694
+ },
+ {
+  "id": "turno_num_695",
+  "file": "turno_num_695.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 695!",
+  "numero": 695
+ },
+ {
+  "id": "turno_num_696",
+  "file": "turno_num_696.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 696!",
+  "numero": 696
+ },
+ {
+  "id": "turno_num_697",
+  "file": "turno_num_697.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 697!",
+  "numero": 697
+ },
+ {
+  "id": "turno_num_698",
+  "file": "turno_num_698.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 698!",
+  "numero": 698
+ },
+ {
+  "id": "turno_num_699",
+  "file": "turno_num_699.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 699!",
+  "numero": 699
+ },
+ {
+  "id": "turno_num_700",
+  "file": "turno_num_700.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 700!",
+  "numero": 700
+ },
+ {
+  "id": "turno_num_701",
+  "file": "turno_num_701.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 701!",
+  "numero": 701
+ },
+ {
+  "id": "turno_num_702",
+  "file": "turno_num_702.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 702!",
+  "numero": 702
+ },
+ {
+  "id": "turno_num_703",
+  "file": "turno_num_703.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 703!",
+  "numero": 703
+ },
+ {
+  "id": "turno_num_704",
+  "file": "turno_num_704.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 704!",
+  "numero": 704
+ },
+ {
+  "id": "turno_num_705",
+  "file": "turno_num_705.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 705!",
+  "numero": 705
+ },
+ {
+  "id": "turno_num_706",
+  "file": "turno_num_706.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 706!",
+  "numero": 706
+ },
+ {
+  "id": "turno_num_707",
+  "file": "turno_num_707.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 707!",
+  "numero": 707
+ },
+ {
+  "id": "turno_num_708",
+  "file": "turno_num_708.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 708!",
+  "numero": 708
+ },
+ {
+  "id": "turno_num_709",
+  "file": "turno_num_709.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 709!",
+  "numero": 709
+ },
+ {
+  "id": "turno_num_710",
+  "file": "turno_num_710.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 710!",
+  "numero": 710
+ },
+ {
+  "id": "turno_num_711",
+  "file": "turno_num_711.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 711!",
+  "numero": 711
+ },
+ {
+  "id": "turno_num_712",
+  "file": "turno_num_712.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 712!",
+  "numero": 712
+ },
+ {
+  "id": "turno_num_713",
+  "file": "turno_num_713.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 713!",
+  "numero": 713
+ },
+ {
+  "id": "turno_num_714",
+  "file": "turno_num_714.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 714!",
+  "numero": 714
+ },
+ {
+  "id": "turno_num_715",
+  "file": "turno_num_715.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 715!",
+  "numero": 715
+ },
+ {
+  "id": "turno_num_716",
+  "file": "turno_num_716.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 716!",
+  "numero": 716
+ },
+ {
+  "id": "turno_num_717",
+  "file": "turno_num_717.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 717!",
+  "numero": 717
+ },
+ {
+  "id": "turno_num_718",
+  "file": "turno_num_718.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 718!",
+  "numero": 718
+ },
+ {
+  "id": "turno_num_719",
+  "file": "turno_num_719.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 719!",
+  "numero": 719
+ },
+ {
+  "id": "turno_num_720",
+  "file": "turno_num_720.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 720!",
+  "numero": 720
+ },
+ {
+  "id": "turno_num_721",
+  "file": "turno_num_721.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 721!",
+  "numero": 721
+ },
+ {
+  "id": "turno_num_722",
+  "file": "turno_num_722.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 722!",
+  "numero": 722
+ },
+ {
+  "id": "turno_num_723",
+  "file": "turno_num_723.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 723!",
+  "numero": 723
+ },
+ {
+  "id": "turno_num_724",
+  "file": "turno_num_724.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 724!",
+  "numero": 724
+ },
+ {
+  "id": "turno_num_725",
+  "file": "turno_num_725.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 725!",
+  "numero": 725
+ },
+ {
+  "id": "turno_num_726",
+  "file": "turno_num_726.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 726!",
+  "numero": 726
+ },
+ {
+  "id": "turno_num_727",
+  "file": "turno_num_727.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 727!",
+  "numero": 727
+ },
+ {
+  "id": "turno_num_728",
+  "file": "turno_num_728.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 728!",
+  "numero": 728
+ },
+ {
+  "id": "turno_num_729",
+  "file": "turno_num_729.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 729!",
+  "numero": 729
+ },
+ {
+  "id": "turno_num_730",
+  "file": "turno_num_730.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 730!",
+  "numero": 730
+ },
+ {
+  "id": "turno_num_731",
+  "file": "turno_num_731.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 731!",
+  "numero": 731
+ },
+ {
+  "id": "turno_num_732",
+  "file": "turno_num_732.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 732!",
+  "numero": 732
+ },
+ {
+  "id": "turno_num_733",
+  "file": "turno_num_733.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 733!",
+  "numero": 733
+ },
+ {
+  "id": "turno_num_734",
+  "file": "turno_num_734.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 734!",
+  "numero": 734
+ },
+ {
+  "id": "turno_num_735",
+  "file": "turno_num_735.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 735!",
+  "numero": 735
+ },
+ {
+  "id": "turno_num_736",
+  "file": "turno_num_736.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 736!",
+  "numero": 736
+ },
+ {
+  "id": "turno_num_737",
+  "file": "turno_num_737.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 737!",
+  "numero": 737
+ },
+ {
+  "id": "turno_num_738",
+  "file": "turno_num_738.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 738!",
+  "numero": 738
+ },
+ {
+  "id": "turno_num_739",
+  "file": "turno_num_739.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 739!",
+  "numero": 739
+ },
+ {
+  "id": "turno_num_740",
+  "file": "turno_num_740.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 740!",
+  "numero": 740
+ },
+ {
+  "id": "turno_num_741",
+  "file": "turno_num_741.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 741!",
+  "numero": 741
+ },
+ {
+  "id": "turno_num_742",
+  "file": "turno_num_742.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 742!",
+  "numero": 742
+ },
+ {
+  "id": "turno_num_743",
+  "file": "turno_num_743.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 743!",
+  "numero": 743
+ },
+ {
+  "id": "turno_num_744",
+  "file": "turno_num_744.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 744!",
+  "numero": 744
+ },
+ {
+  "id": "turno_num_745",
+  "file": "turno_num_745.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 745!",
+  "numero": 745
+ },
+ {
+  "id": "turno_num_746",
+  "file": "turno_num_746.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 746!",
+  "numero": 746
+ },
+ {
+  "id": "turno_num_747",
+  "file": "turno_num_747.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 747!",
+  "numero": 747
+ },
+ {
+  "id": "turno_num_748",
+  "file": "turno_num_748.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 748!",
+  "numero": 748
+ },
+ {
+  "id": "turno_num_749",
+  "file": "turno_num_749.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 749!",
+  "numero": 749
+ },
+ {
+  "id": "turno_num_750",
+  "file": "turno_num_750.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 750!",
+  "numero": 750
+ },
+ {
+  "id": "turno_num_751",
+  "file": "turno_num_751.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 751!",
+  "numero": 751
+ },
+ {
+  "id": "turno_num_752",
+  "file": "turno_num_752.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 752!",
+  "numero": 752
+ },
+ {
+  "id": "turno_num_753",
+  "file": "turno_num_753.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 753!",
+  "numero": 753
+ },
+ {
+  "id": "turno_num_754",
+  "file": "turno_num_754.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 754!",
+  "numero": 754
+ },
+ {
+  "id": "turno_num_755",
+  "file": "turno_num_755.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 755!",
+  "numero": 755
+ },
+ {
+  "id": "turno_num_756",
+  "file": "turno_num_756.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 756!",
+  "numero": 756
+ },
+ {
+  "id": "turno_num_757",
+  "file": "turno_num_757.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 757!",
+  "numero": 757
+ },
+ {
+  "id": "turno_num_758",
+  "file": "turno_num_758.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 758!",
+  "numero": 758
+ },
+ {
+  "id": "turno_num_759",
+  "file": "turno_num_759.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 759!",
+  "numero": 759
+ },
+ {
+  "id": "turno_num_760",
+  "file": "turno_num_760.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 760!",
+  "numero": 760
+ },
+ {
+  "id": "turno_num_761",
+  "file": "turno_num_761.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 761!",
+  "numero": 761
+ },
+ {
+  "id": "turno_num_762",
+  "file": "turno_num_762.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 762!",
+  "numero": 762
+ },
+ {
+  "id": "turno_num_763",
+  "file": "turno_num_763.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 763!",
+  "numero": 763
+ },
+ {
+  "id": "turno_num_764",
+  "file": "turno_num_764.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 764!",
+  "numero": 764
+ },
+ {
+  "id": "turno_num_765",
+  "file": "turno_num_765.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 765!",
+  "numero": 765
+ },
+ {
+  "id": "turno_num_766",
+  "file": "turno_num_766.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 766!",
+  "numero": 766
+ },
+ {
+  "id": "turno_num_767",
+  "file": "turno_num_767.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 767!",
+  "numero": 767
+ },
+ {
+  "id": "turno_num_768",
+  "file": "turno_num_768.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 768!",
+  "numero": 768
+ },
+ {
+  "id": "turno_num_769",
+  "file": "turno_num_769.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 769!",
+  "numero": 769
+ },
+ {
+  "id": "turno_num_770",
+  "file": "turno_num_770.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 770!",
+  "numero": 770
+ },
+ {
+  "id": "turno_num_771",
+  "file": "turno_num_771.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 771!",
+  "numero": 771
+ },
+ {
+  "id": "turno_num_772",
+  "file": "turno_num_772.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 772!",
+  "numero": 772
+ },
+ {
+  "id": "turno_num_773",
+  "file": "turno_num_773.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 773!",
+  "numero": 773
+ },
+ {
+  "id": "turno_num_774",
+  "file": "turno_num_774.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 774!",
+  "numero": 774
+ },
+ {
+  "id": "turno_num_775",
+  "file": "turno_num_775.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 775!",
+  "numero": 775
+ },
+ {
+  "id": "turno_num_776",
+  "file": "turno_num_776.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 776!",
+  "numero": 776
+ },
+ {
+  "id": "turno_num_777",
+  "file": "turno_num_777.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 777!",
+  "numero": 777
+ },
+ {
+  "id": "turno_num_778",
+  "file": "turno_num_778.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 778!",
+  "numero": 778
+ },
+ {
+  "id": "turno_num_779",
+  "file": "turno_num_779.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 779!",
+  "numero": 779
+ },
+ {
+  "id": "turno_num_780",
+  "file": "turno_num_780.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 780!",
+  "numero": 780
+ },
+ {
+  "id": "turno_num_781",
+  "file": "turno_num_781.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 781!",
+  "numero": 781
+ },
+ {
+  "id": "turno_num_782",
+  "file": "turno_num_782.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 782!",
+  "numero": 782
+ },
+ {
+  "id": "turno_num_783",
+  "file": "turno_num_783.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 783!",
+  "numero": 783
+ },
+ {
+  "id": "turno_num_784",
+  "file": "turno_num_784.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 784!",
+  "numero": 784
+ },
+ {
+  "id": "turno_num_785",
+  "file": "turno_num_785.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 785!",
+  "numero": 785
+ },
+ {
+  "id": "turno_num_786",
+  "file": "turno_num_786.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 786!",
+  "numero": 786
+ },
+ {
+  "id": "turno_num_787",
+  "file": "turno_num_787.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 787!",
+  "numero": 787
+ },
+ {
+  "id": "turno_num_788",
+  "file": "turno_num_788.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 788!",
+  "numero": 788
+ },
+ {
+  "id": "turno_num_789",
+  "file": "turno_num_789.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 789!",
+  "numero": 789
+ },
+ {
+  "id": "turno_num_790",
+  "file": "turno_num_790.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 790!",
+  "numero": 790
+ },
+ {
+  "id": "turno_num_791",
+  "file": "turno_num_791.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 791!",
+  "numero": 791
+ },
+ {
+  "id": "turno_num_792",
+  "file": "turno_num_792.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 792!",
+  "numero": 792
+ },
+ {
+  "id": "turno_num_793",
+  "file": "turno_num_793.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 793!",
+  "numero": 793
+ },
+ {
+  "id": "turno_num_794",
+  "file": "turno_num_794.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 794!",
+  "numero": 794
+ },
+ {
+  "id": "turno_num_795",
+  "file": "turno_num_795.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 795!",
+  "numero": 795
+ },
+ {
+  "id": "turno_num_796",
+  "file": "turno_num_796.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 796!",
+  "numero": 796
+ },
+ {
+  "id": "turno_num_797",
+  "file": "turno_num_797.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 797!",
+  "numero": 797
+ },
+ {
+  "id": "turno_num_798",
+  "file": "turno_num_798.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 798!",
+  "numero": 798
+ },
+ {
+  "id": "turno_num_799",
+  "file": "turno_num_799.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 799!",
+  "numero": 799
+ },
+ {
+  "id": "turno_num_800",
+  "file": "turno_num_800.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 800!",
+  "numero": 800
+ },
+ {
+  "id": "turno_num_801",
+  "file": "turno_num_801.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 801!",
+  "numero": 801
+ },
+ {
+  "id": "turno_num_802",
+  "file": "turno_num_802.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 802!",
+  "numero": 802
+ },
+ {
+  "id": "turno_num_803",
+  "file": "turno_num_803.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 803!",
+  "numero": 803
+ },
+ {
+  "id": "turno_num_804",
+  "file": "turno_num_804.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 804!",
+  "numero": 804
+ },
+ {
+  "id": "turno_num_805",
+  "file": "turno_num_805.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 805!",
+  "numero": 805
+ },
+ {
+  "id": "turno_num_806",
+  "file": "turno_num_806.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 806!",
+  "numero": 806
+ },
+ {
+  "id": "turno_num_807",
+  "file": "turno_num_807.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 807!",
+  "numero": 807
+ },
+ {
+  "id": "turno_num_808",
+  "file": "turno_num_808.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 808!",
+  "numero": 808
+ },
+ {
+  "id": "turno_num_809",
+  "file": "turno_num_809.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 809!",
+  "numero": 809
+ },
+ {
+  "id": "turno_num_810",
+  "file": "turno_num_810.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 810!",
+  "numero": 810
+ },
+ {
+  "id": "turno_num_811",
+  "file": "turno_num_811.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 811!",
+  "numero": 811
+ },
+ {
+  "id": "turno_num_812",
+  "file": "turno_num_812.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 812!",
+  "numero": 812
+ },
+ {
+  "id": "turno_num_813",
+  "file": "turno_num_813.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 813!",
+  "numero": 813
+ },
+ {
+  "id": "turno_num_814",
+  "file": "turno_num_814.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 814!",
+  "numero": 814
+ },
+ {
+  "id": "turno_num_815",
+  "file": "turno_num_815.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 815!",
+  "numero": 815
+ },
+ {
+  "id": "turno_num_816",
+  "file": "turno_num_816.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 816!",
+  "numero": 816
+ },
+ {
+  "id": "turno_num_817",
+  "file": "turno_num_817.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 817!",
+  "numero": 817
+ },
+ {
+  "id": "turno_num_818",
+  "file": "turno_num_818.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 818!",
+  "numero": 818
+ },
+ {
+  "id": "turno_num_819",
+  "file": "turno_num_819.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 819!",
+  "numero": 819
+ },
+ {
+  "id": "turno_num_820",
+  "file": "turno_num_820.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 820!",
+  "numero": 820
+ },
+ {
+  "id": "turno_num_821",
+  "file": "turno_num_821.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 821!",
+  "numero": 821
+ },
+ {
+  "id": "turno_num_822",
+  "file": "turno_num_822.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 822!",
+  "numero": 822
+ },
+ {
+  "id": "turno_num_823",
+  "file": "turno_num_823.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 823!",
+  "numero": 823
+ },
+ {
+  "id": "turno_num_824",
+  "file": "turno_num_824.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 824!",
+  "numero": 824
+ },
+ {
+  "id": "turno_num_825",
+  "file": "turno_num_825.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 825!",
+  "numero": 825
+ },
+ {
+  "id": "turno_num_826",
+  "file": "turno_num_826.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 826!",
+  "numero": 826
+ },
+ {
+  "id": "turno_num_827",
+  "file": "turno_num_827.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 827!",
+  "numero": 827
+ },
+ {
+  "id": "turno_num_828",
+  "file": "turno_num_828.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 828!",
+  "numero": 828
+ },
+ {
+  "id": "turno_num_829",
+  "file": "turno_num_829.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 829!",
+  "numero": 829
+ },
+ {
+  "id": "turno_num_830",
+  "file": "turno_num_830.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 830!",
+  "numero": 830
+ },
+ {
+  "id": "turno_num_831",
+  "file": "turno_num_831.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 831!",
+  "numero": 831
+ },
+ {
+  "id": "turno_num_832",
+  "file": "turno_num_832.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 832!",
+  "numero": 832
+ },
+ {
+  "id": "turno_num_833",
+  "file": "turno_num_833.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 833!",
+  "numero": 833
+ },
+ {
+  "id": "turno_num_834",
+  "file": "turno_num_834.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 834!",
+  "numero": 834
+ },
+ {
+  "id": "turno_num_835",
+  "file": "turno_num_835.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 835!",
+  "numero": 835
+ },
+ {
+  "id": "turno_num_836",
+  "file": "turno_num_836.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 836!",
+  "numero": 836
+ },
+ {
+  "id": "turno_num_837",
+  "file": "turno_num_837.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 837!",
+  "numero": 837
+ },
+ {
+  "id": "turno_num_838",
+  "file": "turno_num_838.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 838!",
+  "numero": 838
+ },
+ {
+  "id": "turno_num_839",
+  "file": "turno_num_839.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 839!",
+  "numero": 839
+ },
+ {
+  "id": "turno_num_840",
+  "file": "turno_num_840.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 840!",
+  "numero": 840
+ },
+ {
+  "id": "turno_num_841",
+  "file": "turno_num_841.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 841!",
+  "numero": 841
+ },
+ {
+  "id": "turno_num_842",
+  "file": "turno_num_842.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 842!",
+  "numero": 842
+ },
+ {
+  "id": "turno_num_843",
+  "file": "turno_num_843.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 843!",
+  "numero": 843
+ },
+ {
+  "id": "turno_num_844",
+  "file": "turno_num_844.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 844!",
+  "numero": 844
+ },
+ {
+  "id": "turno_num_845",
+  "file": "turno_num_845.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 845!",
+  "numero": 845
+ },
+ {
+  "id": "turno_num_846",
+  "file": "turno_num_846.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 846!",
+  "numero": 846
+ },
+ {
+  "id": "turno_num_847",
+  "file": "turno_num_847.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 847!",
+  "numero": 847
+ },
+ {
+  "id": "turno_num_848",
+  "file": "turno_num_848.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 848!",
+  "numero": 848
+ },
+ {
+  "id": "turno_num_849",
+  "file": "turno_num_849.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 849!",
+  "numero": 849
+ },
+ {
+  "id": "turno_num_850",
+  "file": "turno_num_850.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 850!",
+  "numero": 850
+ },
+ {
+  "id": "turno_num_851",
+  "file": "turno_num_851.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 851!",
+  "numero": 851
+ },
+ {
+  "id": "turno_num_852",
+  "file": "turno_num_852.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 852!",
+  "numero": 852
+ },
+ {
+  "id": "turno_num_853",
+  "file": "turno_num_853.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 853!",
+  "numero": 853
+ },
+ {
+  "id": "turno_num_854",
+  "file": "turno_num_854.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 854!",
+  "numero": 854
+ },
+ {
+  "id": "turno_num_855",
+  "file": "turno_num_855.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 855!",
+  "numero": 855
+ },
+ {
+  "id": "turno_num_856",
+  "file": "turno_num_856.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 856!",
+  "numero": 856
+ },
+ {
+  "id": "turno_num_857",
+  "file": "turno_num_857.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 857!",
+  "numero": 857
+ },
+ {
+  "id": "turno_num_858",
+  "file": "turno_num_858.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 858!",
+  "numero": 858
+ },
+ {
+  "id": "turno_num_859",
+  "file": "turno_num_859.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 859!",
+  "numero": 859
+ },
+ {
+  "id": "turno_num_860",
+  "file": "turno_num_860.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 860!",
+  "numero": 860
+ },
+ {
+  "id": "turno_num_861",
+  "file": "turno_num_861.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 861!",
+  "numero": 861
+ },
+ {
+  "id": "turno_num_862",
+  "file": "turno_num_862.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 862!",
+  "numero": 862
+ },
+ {
+  "id": "turno_num_863",
+  "file": "turno_num_863.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 863!",
+  "numero": 863
+ },
+ {
+  "id": "turno_num_864",
+  "file": "turno_num_864.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 864!",
+  "numero": 864
+ },
+ {
+  "id": "turno_num_865",
+  "file": "turno_num_865.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 865!",
+  "numero": 865
+ },
+ {
+  "id": "turno_num_866",
+  "file": "turno_num_866.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 866!",
+  "numero": 866
+ },
+ {
+  "id": "turno_num_867",
+  "file": "turno_num_867.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 867!",
+  "numero": 867
+ },
+ {
+  "id": "turno_num_868",
+  "file": "turno_num_868.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 868!",
+  "numero": 868
+ },
+ {
+  "id": "turno_num_869",
+  "file": "turno_num_869.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 869!",
+  "numero": 869
+ },
+ {
+  "id": "turno_num_870",
+  "file": "turno_num_870.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 870!",
+  "numero": 870
+ },
+ {
+  "id": "turno_num_871",
+  "file": "turno_num_871.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 871!",
+  "numero": 871
+ },
+ {
+  "id": "turno_num_872",
+  "file": "turno_num_872.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 872!",
+  "numero": 872
+ },
+ {
+  "id": "turno_num_873",
+  "file": "turno_num_873.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 873!",
+  "numero": 873
+ },
+ {
+  "id": "turno_num_874",
+  "file": "turno_num_874.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 874!",
+  "numero": 874
+ },
+ {
+  "id": "turno_num_875",
+  "file": "turno_num_875.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 875!",
+  "numero": 875
+ },
+ {
+  "id": "turno_num_876",
+  "file": "turno_num_876.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 876!",
+  "numero": 876
+ },
+ {
+  "id": "turno_num_877",
+  "file": "turno_num_877.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 877!",
+  "numero": 877
+ },
+ {
+  "id": "turno_num_878",
+  "file": "turno_num_878.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 878!",
+  "numero": 878
+ },
+ {
+  "id": "turno_num_879",
+  "file": "turno_num_879.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 879!",
+  "numero": 879
+ },
+ {
+  "id": "turno_num_880",
+  "file": "turno_num_880.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 880!",
+  "numero": 880
+ },
+ {
+  "id": "turno_num_881",
+  "file": "turno_num_881.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 881!",
+  "numero": 881
+ },
+ {
+  "id": "turno_num_882",
+  "file": "turno_num_882.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 882!",
+  "numero": 882
+ },
+ {
+  "id": "turno_num_883",
+  "file": "turno_num_883.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 883!",
+  "numero": 883
+ },
+ {
+  "id": "turno_num_884",
+  "file": "turno_num_884.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 884!",
+  "numero": 884
+ },
+ {
+  "id": "turno_num_885",
+  "file": "turno_num_885.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 885!",
+  "numero": 885
+ },
+ {
+  "id": "turno_num_886",
+  "file": "turno_num_886.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 886!",
+  "numero": 886
+ },
+ {
+  "id": "turno_num_887",
+  "file": "turno_num_887.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 887!",
+  "numero": 887
+ },
+ {
+  "id": "turno_num_888",
+  "file": "turno_num_888.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 888!",
+  "numero": 888
+ },
+ {
+  "id": "turno_num_889",
+  "file": "turno_num_889.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 889!",
+  "numero": 889
+ },
+ {
+  "id": "turno_num_890",
+  "file": "turno_num_890.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 890!",
+  "numero": 890
+ },
+ {
+  "id": "turno_num_891",
+  "file": "turno_num_891.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 891!",
+  "numero": 891
+ },
+ {
+  "id": "turno_num_892",
+  "file": "turno_num_892.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 892!",
+  "numero": 892
+ },
+ {
+  "id": "turno_num_893",
+  "file": "turno_num_893.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 893!",
+  "numero": 893
+ },
+ {
+  "id": "turno_num_894",
+  "file": "turno_num_894.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 894!",
+  "numero": 894
+ },
+ {
+  "id": "turno_num_895",
+  "file": "turno_num_895.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 895!",
+  "numero": 895
+ },
+ {
+  "id": "turno_num_896",
+  "file": "turno_num_896.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 896!",
+  "numero": 896
+ },
+ {
+  "id": "turno_num_897",
+  "file": "turno_num_897.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 897!",
+  "numero": 897
+ },
+ {
+  "id": "turno_num_898",
+  "file": "turno_num_898.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 898!",
+  "numero": 898
+ },
+ {
+  "id": "turno_num_899",
+  "file": "turno_num_899.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 899!",
+  "numero": 899
+ },
+ {
+  "id": "turno_num_900",
+  "file": "turno_num_900.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 900!",
+  "numero": 900
+ },
+ {
+  "id": "turno_num_901",
+  "file": "turno_num_901.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 901!",
+  "numero": 901
+ },
+ {
+  "id": "turno_num_902",
+  "file": "turno_num_902.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 902!",
+  "numero": 902
+ },
+ {
+  "id": "turno_num_903",
+  "file": "turno_num_903.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 903!",
+  "numero": 903
+ },
+ {
+  "id": "turno_num_904",
+  "file": "turno_num_904.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 904!",
+  "numero": 904
+ },
+ {
+  "id": "turno_num_905",
+  "file": "turno_num_905.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 905!",
+  "numero": 905
+ },
+ {
+  "id": "turno_num_906",
+  "file": "turno_num_906.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 906!",
+  "numero": 906
+ },
+ {
+  "id": "turno_num_907",
+  "file": "turno_num_907.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 907!",
+  "numero": 907
+ },
+ {
+  "id": "turno_num_908",
+  "file": "turno_num_908.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 908!",
+  "numero": 908
+ },
+ {
+  "id": "turno_num_909",
+  "file": "turno_num_909.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 909!",
+  "numero": 909
+ },
+ {
+  "id": "turno_num_910",
+  "file": "turno_num_910.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 910!",
+  "numero": 910
+ },
+ {
+  "id": "turno_num_911",
+  "file": "turno_num_911.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 911!",
+  "numero": 911
+ },
+ {
+  "id": "turno_num_912",
+  "file": "turno_num_912.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 912!",
+  "numero": 912
+ },
+ {
+  "id": "turno_num_913",
+  "file": "turno_num_913.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 913!",
+  "numero": 913
+ },
+ {
+  "id": "turno_num_914",
+  "file": "turno_num_914.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 914!",
+  "numero": 914
+ },
+ {
+  "id": "turno_num_915",
+  "file": "turno_num_915.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 915!",
+  "numero": 915
+ },
+ {
+  "id": "turno_num_916",
+  "file": "turno_num_916.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 916!",
+  "numero": 916
+ },
+ {
+  "id": "turno_num_917",
+  "file": "turno_num_917.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 917!",
+  "numero": 917
+ },
+ {
+  "id": "turno_num_918",
+  "file": "turno_num_918.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 918!",
+  "numero": 918
+ },
+ {
+  "id": "turno_num_919",
+  "file": "turno_num_919.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 919!",
+  "numero": 919
+ },
+ {
+  "id": "turno_num_920",
+  "file": "turno_num_920.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 920!",
+  "numero": 920
+ },
+ {
+  "id": "turno_num_921",
+  "file": "turno_num_921.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 921!",
+  "numero": 921
+ },
+ {
+  "id": "turno_num_922",
+  "file": "turno_num_922.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 922!",
+  "numero": 922
+ },
+ {
+  "id": "turno_num_923",
+  "file": "turno_num_923.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 923!",
+  "numero": 923
+ },
+ {
+  "id": "turno_num_924",
+  "file": "turno_num_924.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 924!",
+  "numero": 924
+ },
+ {
+  "id": "turno_num_925",
+  "file": "turno_num_925.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 925!",
+  "numero": 925
+ },
+ {
+  "id": "turno_num_926",
+  "file": "turno_num_926.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 926!",
+  "numero": 926
+ },
+ {
+  "id": "turno_num_927",
+  "file": "turno_num_927.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 927!",
+  "numero": 927
+ },
+ {
+  "id": "turno_num_928",
+  "file": "turno_num_928.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 928!",
+  "numero": 928
+ },
+ {
+  "id": "turno_num_929",
+  "file": "turno_num_929.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 929!",
+  "numero": 929
+ },
+ {
+  "id": "turno_num_930",
+  "file": "turno_num_930.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 930!",
+  "numero": 930
+ },
+ {
+  "id": "turno_num_931",
+  "file": "turno_num_931.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 931!",
+  "numero": 931
+ },
+ {
+  "id": "turno_num_932",
+  "file": "turno_num_932.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 932!",
+  "numero": 932
+ },
+ {
+  "id": "turno_num_933",
+  "file": "turno_num_933.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 933!",
+  "numero": 933
+ },
+ {
+  "id": "turno_num_934",
+  "file": "turno_num_934.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 934!",
+  "numero": 934
+ },
+ {
+  "id": "turno_num_935",
+  "file": "turno_num_935.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 935!",
+  "numero": 935
+ },
+ {
+  "id": "turno_num_936",
+  "file": "turno_num_936.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 936!",
+  "numero": 936
+ },
+ {
+  "id": "turno_num_937",
+  "file": "turno_num_937.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 937!",
+  "numero": 937
+ },
+ {
+  "id": "turno_num_938",
+  "file": "turno_num_938.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 938!",
+  "numero": 938
+ },
+ {
+  "id": "turno_num_939",
+  "file": "turno_num_939.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 939!",
+  "numero": 939
+ },
+ {
+  "id": "turno_num_940",
+  "file": "turno_num_940.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 940!",
+  "numero": 940
+ },
+ {
+  "id": "turno_num_941",
+  "file": "turno_num_941.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 941!",
+  "numero": 941
+ },
+ {
+  "id": "turno_num_942",
+  "file": "turno_num_942.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 942!",
+  "numero": 942
+ },
+ {
+  "id": "turno_num_943",
+  "file": "turno_num_943.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 943!",
+  "numero": 943
+ },
+ {
+  "id": "turno_num_944",
+  "file": "turno_num_944.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 944!",
+  "numero": 944
+ },
+ {
+  "id": "turno_num_945",
+  "file": "turno_num_945.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 945!",
+  "numero": 945
+ },
+ {
+  "id": "turno_num_946",
+  "file": "turno_num_946.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 946!",
+  "numero": 946
+ },
+ {
+  "id": "turno_num_947",
+  "file": "turno_num_947.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 947!",
+  "numero": 947
+ },
+ {
+  "id": "turno_num_948",
+  "file": "turno_num_948.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 948!",
+  "numero": 948
+ },
+ {
+  "id": "turno_num_949",
+  "file": "turno_num_949.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 949!",
+  "numero": 949
+ },
+ {
+  "id": "turno_num_950",
+  "file": "turno_num_950.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 950!",
+  "numero": 950
+ },
+ {
+  "id": "turno_num_951",
+  "file": "turno_num_951.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 951!",
+  "numero": 951
+ },
+ {
+  "id": "turno_num_952",
+  "file": "turno_num_952.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 952!",
+  "numero": 952
+ },
+ {
+  "id": "turno_num_953",
+  "file": "turno_num_953.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 953!",
+  "numero": 953
+ },
+ {
+  "id": "turno_num_954",
+  "file": "turno_num_954.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 954!",
+  "numero": 954
+ },
+ {
+  "id": "turno_num_955",
+  "file": "turno_num_955.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 955!",
+  "numero": 955
+ },
+ {
+  "id": "turno_num_956",
+  "file": "turno_num_956.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 956!",
+  "numero": 956
+ },
+ {
+  "id": "turno_num_957",
+  "file": "turno_num_957.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 957!",
+  "numero": 957
+ },
+ {
+  "id": "turno_num_958",
+  "file": "turno_num_958.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 958!",
+  "numero": 958
+ },
+ {
+  "id": "turno_num_959",
+  "file": "turno_num_959.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 959!",
+  "numero": 959
+ },
+ {
+  "id": "turno_num_960",
+  "file": "turno_num_960.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 960!",
+  "numero": 960
+ },
+ {
+  "id": "turno_num_961",
+  "file": "turno_num_961.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 961!",
+  "numero": 961
+ },
+ {
+  "id": "turno_num_962",
+  "file": "turno_num_962.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 962!",
+  "numero": 962
+ },
+ {
+  "id": "turno_num_963",
+  "file": "turno_num_963.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 963!",
+  "numero": 963
+ },
+ {
+  "id": "turno_num_964",
+  "file": "turno_num_964.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 964!",
+  "numero": 964
+ },
+ {
+  "id": "turno_num_965",
+  "file": "turno_num_965.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 965!",
+  "numero": 965
+ },
+ {
+  "id": "turno_num_966",
+  "file": "turno_num_966.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 966!",
+  "numero": 966
+ },
+ {
+  "id": "turno_num_967",
+  "file": "turno_num_967.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 967!",
+  "numero": 967
+ },
+ {
+  "id": "turno_num_968",
+  "file": "turno_num_968.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 968!",
+  "numero": 968
+ },
+ {
+  "id": "turno_num_969",
+  "file": "turno_num_969.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 969!",
+  "numero": 969
+ },
+ {
+  "id": "turno_num_970",
+  "file": "turno_num_970.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 970!",
+  "numero": 970
+ },
+ {
+  "id": "turno_num_971",
+  "file": "turno_num_971.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 971!",
+  "numero": 971
+ },
+ {
+  "id": "turno_num_972",
+  "file": "turno_num_972.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 972!",
+  "numero": 972
+ },
+ {
+  "id": "turno_num_973",
+  "file": "turno_num_973.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 973!",
+  "numero": 973
+ },
+ {
+  "id": "turno_num_974",
+  "file": "turno_num_974.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 974!",
+  "numero": 974
+ },
+ {
+  "id": "turno_num_975",
+  "file": "turno_num_975.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 975!",
+  "numero": 975
+ },
+ {
+  "id": "turno_num_976",
+  "file": "turno_num_976.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 976!",
+  "numero": 976
+ },
+ {
+  "id": "turno_num_977",
+  "file": "turno_num_977.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 977!",
+  "numero": 977
+ },
+ {
+  "id": "turno_num_978",
+  "file": "turno_num_978.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 978!",
+  "numero": 978
+ },
+ {
+  "id": "turno_num_979",
+  "file": "turno_num_979.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 979!",
+  "numero": 979
+ },
+ {
+  "id": "turno_num_980",
+  "file": "turno_num_980.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 980!",
+  "numero": 980
+ },
+ {
+  "id": "turno_num_981",
+  "file": "turno_num_981.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 981!",
+  "numero": 981
+ },
+ {
+  "id": "turno_num_982",
+  "file": "turno_num_982.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 982!",
+  "numero": 982
+ },
+ {
+  "id": "turno_num_983",
+  "file": "turno_num_983.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 983!",
+  "numero": 983
+ },
+ {
+  "id": "turno_num_984",
+  "file": "turno_num_984.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 984!",
+  "numero": 984
+ },
+ {
+  "id": "turno_num_985",
+  "file": "turno_num_985.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 985!",
+  "numero": 985
+ },
+ {
+  "id": "turno_num_986",
+  "file": "turno_num_986.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 986!",
+  "numero": 986
+ },
+ {
+  "id": "turno_num_987",
+  "file": "turno_num_987.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 987!",
+  "numero": 987
+ },
+ {
+  "id": "turno_num_988",
+  "file": "turno_num_988.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 988!",
+  "numero": 988
+ },
+ {
+  "id": "turno_num_989",
+  "file": "turno_num_989.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 989!",
+  "numero": 989
+ },
+ {
+  "id": "turno_num_990",
+  "file": "turno_num_990.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 990!",
+  "numero": 990
+ },
+ {
+  "id": "turno_num_991",
+  "file": "turno_num_991.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 991!",
+  "numero": 991
+ },
+ {
+  "id": "turno_num_992",
+  "file": "turno_num_992.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 992!",
+  "numero": 992
+ },
+ {
+  "id": "turno_num_993",
+  "file": "turno_num_993.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 993!",
+  "numero": 993
+ },
+ {
+  "id": "turno_num_994",
+  "file": "turno_num_994.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 994!",
+  "numero": 994
+ },
+ {
+  "id": "turno_num_995",
+  "file": "turno_num_995.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 995!",
+  "numero": 995
+ },
+ {
+  "id": "turno_num_996",
+  "file": "turno_num_996.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 996!",
+  "numero": 996
+ },
+ {
+  "id": "turno_num_997",
+  "file": "turno_num_997.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 997!",
+  "numero": 997
+ },
+ {
+  "id": "turno_num_998",
+  "file": "turno_num_998.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 998!",
+  "numero": 998
+ },
+ {
+  "id": "turno_num_999",
+  "file": "turno_num_999.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 999!",
+  "numero": 999
+ },
+ {
+  "id": "turno_gruppo_2",
+  "file": "turno_gruppo_2.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 2 persone!",
+  "numero": 2
+ },
+ {
+  "id": "turno_gruppo_3",
+  "file": "turno_gruppo_3.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 3 persone!",
+  "numero": 3
+ },
+ {
+  "id": "turno_gruppo_4",
+  "file": "turno_gruppo_4.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 4 persone!",
+  "numero": 4
+ },
+ {
+  "id": "turno_gruppo_5",
+  "file": "turno_gruppo_5.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 5 persone!",
+  "numero": 5
+ },
+ {
+  "id": "turno_gruppo_6",
+  "file": "turno_gruppo_6.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 6 persone!",
+  "numero": 6
+ },
+ {
+  "id": "turno_gruppo_7",
+  "file": "turno_gruppo_7.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 7 persone!",
+  "numero": 7
+ },
+ {
+  "id": "turno_gruppo_8",
+  "file": "turno_gruppo_8.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 8 persone!",
+  "numero": 8
+ },
+ {
+  "id": "turno_gruppo_9",
+  "file": "turno_gruppo_9.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 9 persone!",
+  "numero": 9
+ },
+ {
+  "id": "turno_gruppo_10",
+  "file": "turno_gruppo_10.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 10 persone!",
+  "numero": 10
+ },
+ {
+  "id": "turno_gruppo_11",
+  "file": "turno_gruppo_11.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 11 persone!",
+  "numero": 11
+ },
+ {
+  "id": "turno_gruppo_12",
+  "file": "turno_gruppo_12.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 12 persone!",
+  "numero": 12
+ },
+ {
+  "id": "turno_gruppo_13",
+  "file": "turno_gruppo_13.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 13 persone!",
+  "numero": 13
+ },
+ {
+  "id": "turno_gruppo_14",
+  "file": "turno_gruppo_14.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 14 persone!",
+  "numero": 14
+ },
+ {
+  "id": "turno_gruppo_15",
+  "file": "turno_gruppo_15.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 15 persone!",
+  "numero": 15
+ },
+ {
+  "id": "turno_gruppo_16",
+  "file": "turno_gruppo_16.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 16 persone!",
+  "numero": 16
+ },
+ {
+  "id": "turno_gruppo_17",
+  "file": "turno_gruppo_17.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 17 persone!",
+  "numero": 17
+ },
+ {
+  "id": "turno_gruppo_18",
+  "file": "turno_gruppo_18.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 18 persone!",
+  "numero": 18
+ },
+ {
+  "id": "turno_gruppo_19",
+  "file": "turno_gruppo_19.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 19 persone!",
+  "numero": 19
+ },
+ {
+  "id": "turno_gruppo_20",
+  "file": "turno_gruppo_20.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 20 persone!",
+  "numero": 20
+ },
+ {
+  "id": "turno_gruppo_21",
+  "file": "turno_gruppo_21.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 21 persone!",
+  "numero": 21
+ },
+ {
+  "id": "turno_gruppo_22",
+  "file": "turno_gruppo_22.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 22 persone!",
+  "numero": 22
+ },
+ {
+  "id": "turno_gruppo_23",
+  "file": "turno_gruppo_23.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 23 persone!",
+  "numero": 23
+ },
+ {
+  "id": "turno_gruppo_24",
+  "file": "turno_gruppo_24.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 24 persone!",
+  "numero": 24
+ },
+ {
+  "id": "turno_gruppo_25",
+  "file": "turno_gruppo_25.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 25 persone!",
+  "numero": 25
+ },
+ {
+  "id": "turno_gruppo_26",
+  "file": "turno_gruppo_26.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 26 persone!",
+  "numero": 26
+ },
+ {
+  "id": "turno_gruppo_27",
+  "file": "turno_gruppo_27.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 27 persone!",
+  "numero": 27
+ },
+ {
+  "id": "turno_gruppo_28",
+  "file": "turno_gruppo_28.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 28 persone!",
+  "numero": 28
+ },
+ {
+  "id": "turno_gruppo_29",
+  "file": "turno_gruppo_29.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 29 persone!",
+  "numero": 29
+ },
+ {
+  "id": "turno_gruppo_30",
+  "file": "turno_gruppo_30.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 30 persone!",
+  "numero": 30
+ },
+ {
+  "id": "turno_gruppo_31",
+  "file": "turno_gruppo_31.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 31 persone!",
+  "numero": 31
+ },
+ {
+  "id": "turno_gruppo_32",
+  "file": "turno_gruppo_32.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 32 persone!",
+  "numero": 32
+ },
+ {
+  "id": "turno_gruppo_33",
+  "file": "turno_gruppo_33.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 33 persone!",
+  "numero": 33
+ },
+ {
+  "id": "turno_gruppo_34",
+  "file": "turno_gruppo_34.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 34 persone!",
+  "numero": 34
+ },
+ {
+  "id": "turno_gruppo_35",
+  "file": "turno_gruppo_35.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 35 persone!",
+  "numero": 35
+ },
+ {
+  "id": "turno_gruppo_36",
+  "file": "turno_gruppo_36.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 36 persone!",
+  "numero": 36
+ },
+ {
+  "id": "turno_gruppo_37",
+  "file": "turno_gruppo_37.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 37 persone!",
+  "numero": 37
+ },
+ {
+  "id": "turno_gruppo_38",
+  "file": "turno_gruppo_38.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 38 persone!",
+  "numero": 38
+ },
+ {
+  "id": "turno_gruppo_39",
+  "file": "turno_gruppo_39.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 39 persone!",
+  "numero": 39
+ },
+ {
+  "id": "turno_gruppo_40",
+  "file": "turno_gruppo_40.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Gruppo di 40 persone!",
+  "numero": 40
+ },
+ {
+  "id": "turno_pinguini_2",
+  "file": "turno_pinguini_2.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Ricordatevi di riportare alla cassa anche i 2 pinguini e orsetti!",
+  "numero": 2
+ },
+ {
+  "id": "turno_pinguini_3",
+  "file": "turno_pinguini_3.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Ricordatevi di riportare alla cassa anche i 3 pinguini e orsetti!",
+  "numero": 3
+ },
+ {
+  "id": "turno_pinguini_4",
+  "file": "turno_pinguini_4.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Ricordatevi di riportare alla cassa anche i 4 pinguini e orsetti!",
+  "numero": 4
+ },
+ {
+  "id": "turno_pinguini_5",
+  "file": "turno_pinguini_5.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Ricordatevi di riportare alla cassa anche i 5 pinguini e orsetti!",
+  "numero": 5
+ },
+ {
+  "id": "turno_pinguini_6",
+  "file": "turno_pinguini_6.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Ricordatevi di riportare alla cassa anche i 6 pinguini e orsetti!",
+  "numero": 6
+ },
+ {
+  "id": "turno_pinguini_7",
+  "file": "turno_pinguini_7.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Ricordatevi di riportare alla cassa anche i 7 pinguini e orsetti!",
+  "numero": 7
+ },
+ {
+  "id": "turno_pinguini_8",
+  "file": "turno_pinguini_8.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Ricordatevi di riportare alla cassa anche i 8 pinguini e orsetti!",
+  "numero": 8
+ },
+ {
+  "id": "turno_pinguini_9",
+  "file": "turno_pinguini_9.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Ricordatevi di riportare alla cassa anche i 9 pinguini e orsetti!",
+  "numero": 9
+ },
+ {
+  "id": "turno_pinguini_10",
+  "file": "turno_pinguini_10.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Ricordatevi di riportare alla cassa anche i 10 pinguini e orsetti!",
+  "numero": 10
+ },
+ {
+  "id": "turno_pinguini_11",
+  "file": "turno_pinguini_11.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Ricordatevi di riportare alla cassa anche i 11 pinguini e orsetti!",
+  "numero": 11
+ },
+ {
+  "id": "turno_pinguini_12",
+  "file": "turno_pinguini_12.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Ricordatevi di riportare alla cassa anche i 12 pinguini e orsetti!",
+  "numero": 12
+ },
+ {
+  "id": "turno_pinguini_13",
+  "file": "turno_pinguini_13.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Ricordatevi di riportare alla cassa anche i 13 pinguini e orsetti!",
+  "numero": 13
+ },
+ {
+  "id": "turno_pinguini_14",
+  "file": "turno_pinguini_14.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Ricordatevi di riportare alla cassa anche i 14 pinguini e orsetti!",
+  "numero": 14
+ },
+ {
+  "id": "turno_pinguini_15",
+  "file": "turno_pinguini_15.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Ricordatevi di riportare alla cassa anche i 15 pinguini e orsetti!",
+  "numero": 15
+ },
+ {
+  "id": "turno_pinguini_16",
+  "file": "turno_pinguini_16.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Ricordatevi di riportare alla cassa anche i 16 pinguini e orsetti!",
+  "numero": 16
+ },
+ {
+  "id": "turno_pinguini_17",
+  "file": "turno_pinguini_17.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Ricordatevi di riportare alla cassa anche i 17 pinguini e orsetti!",
+  "numero": 17
+ },
+ {
+  "id": "turno_pinguini_18",
+  "file": "turno_pinguini_18.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Ricordatevi di riportare alla cassa anche i 18 pinguini e orsetti!",
+  "numero": 18
+ },
+ {
+  "id": "turno_pinguini_19",
+  "file": "turno_pinguini_19.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Ricordatevi di riportare alla cassa anche i 19 pinguini e orsetti!",
+  "numero": 19
+ },
+ {
+  "id": "turno_pinguini_20",
+  "file": "turno_pinguini_20.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Ricordatevi di riportare alla cassa anche i 20 pinguini e orsetti!",
+  "numero": 20
+ },
+ {
+  "id": "benvenuto",
+  "file": "benvenuto.mp3",
+  "categoria": "annunci",
+  "testo": "Benvenuti a Àis Skèiting Sàrnico, la pista del ghiaccio di Sàrnico! Pattini ai piedi, sorriso stampato in faccia e... buon divertimento a tutti!"
+ },
+ {
+  "id": "apertura",
+  "file": "apertura.mp3",
+  "categoria": "orari",
+  "testo": "La pista è aperta! Si parte: tutti sul ghiaccio!"
+ },
+ {
+  "id": "chiusura_15min",
+  "file": "chiusura_15min.mp3",
+  "categoria": "orari",
+  "testo": "Mancano quindici minuti alla chiusura: godetevi gli ultimi giri!"
+ },
+ {
+  "id": "chiusura_5min",
+  "file": "chiusura_5min.mp3",
+  "categoria": "orari",
+  "testo": "Ultimi cinque minuti sul ghiaccio! Preparatevi a uscire dalla pista."
+ },
+ {
+  "id": "chiusura",
+  "file": "chiusura.mp3",
+  "categoria": "orari",
+  "testo": "La pista è chiusa! Grazie a tutti, vi aspettiamo presto!"
+ },
+ {
+  "id": "regole",
+  "file": "regole.mp3",
+  "categoria": "annunci",
+  "testo": "Per divertirci tutti in sicurezza: si pattina tutti nello stesso senso, non si corre, non si spinge e niente sgambetti. Pinguini e orsetti sono per i più piccoli e per chi impara. Grazie!"
+ },
+ {
+  "id": "pulizia_pista",
+  "file": "pulizia_pista.mp3",
+  "categoria": "annunci",
+  "testo": "Attenzione, attenzione! Tra pochi istanti la pista verrà pulita. Fate attenzione alla pala: lasciate passare chi pulisce e pattinate con prudenza. Grazie a tutti!"
+ },
+ {
+  "id": "noleggio_pinguini",
+  "file": "noleggio_pinguini.mp3",
+  "categoria": "annunci",
+  "testo": "Per i più piccoli e per chi è alle prime armi, alla cassa vi aspettano i nostri pinguini e orsetti: quattro euro per un'ora! Si pattina tenendosi a loro, e cadere diventa quasi impossibile!"
+ },
+ {
+  "id": "auguri_natale",
+  "file": "auguri_natale.mp3",
+  "categoria": "feste",
+  "testo": "Tanti auguri di buon Natale da tutta Àis Skèiting Sàrnico!"
+ },
+ {
+  "id": "auguri_capodanno",
+  "file": "auguri_capodanno.mp3",
+  "categoria": "feste",
+  "testo": "Buon anno a tutti! Il nuovo anno si comincia pattinando!"
+ },
+ {
+  "id": "ultimo_giorno",
+  "file": "ultimo_giorno.mp3",
+  "categoria": "feste",
+  "testo": "Oggi è l'ultimo giorno di Àis Skèiting Sàrnico: grazie di cuore a tutti e arrivederci alla prossima stagione!"
+ },
+ {
+  "id": "passanti_1",
+  "file": "passanti_1.mp3",
+  "categoria": "passanti",
+  "testo": "Àis Skèiting Sàrnico: il ghiaccio più divertente del lago! Pattini compresi nel prezzo, pinguini e orsetti per i più piccoli e tanta musica. Vi aspettiamo!"
+ },
+ {
+  "id": "passanti_2",
+  "file": "passanti_2.mp3",
+  "categoria": "passanti",
+  "testo": "Quest'inverno regalatevi una giornata sul ghiaccio! A Àis Skèiting Sàrnico il divertimento è per tutta la famiglia, dai più piccoli ai nonni!"
+ },
+ {
+  "id": "passanti_3",
+  "file": "passanti_3.mp3",
+  "categoria": "passanti",
+  "testo": "Pattini ai piedi e via! Sulla nostra pista si scivola, si ride e ci si diverte insieme. Pattini, pinguini e orsetti a noleggio, direttamente alla cassa!"
+ },
+ {
+  "id": "passanti_4",
+  "file": "passanti_4.mp3",
+  "categoria": "passanti",
+  "testo": "Avete mai visto un pinguino pattinare? Da noi sì! Con i nostri pinguini e i nostri orsetti anche i più piccoli imparano a pattinare in un attimo!"
+ },
+ {
+  "id": "passanti_5",
+  "file": "passanti_5.mp3",
+  "categoria": "passanti",
+  "testo": "Una serata diversa con gli amici? Un pomeriggio speciale con i bambini? Àis Skèiting Sàrnico è il posto giusto: aperti anche la sera fino alle ventitré!"
+ },
+ {
+  "id": "passanti_6",
+  "file": "passanti_6.mp3",
+  "categoria": "passanti",
+  "testo": "Luci, musica e ghiaccio: la magia dell'inverno è arrivata a Sàrnico! Àis Skèiting Sàrnico... scivolare non è mai stato così bello!"
+ },
+ {
+  "id": "turno_fine_0",
+  "file": "turno_fine_0.mp3",
+  "categoria": "turni",
+  "testo": "Il tempo in pista è terminato! Uscite dalla pista e riportate gli eventuali pinguini e orsetti alla cassa. Grazie, e tornate a trovarci!"
+ },
+ {
+  "id": "turno_fine_1",
+  "file": "turno_fine_1.mp3",
+  "categoria": "turni",
+  "testo": "Il vostro tempo è finito: vi aspettiamo all'uscita della pista, con i pinguini e gli orsetti!"
+ },
+ {
+  "id": "turno_fine_2",
+  "file": "turno_fine_2.mp3",
+  "categoria": "turni",
+  "testo": "Ultima chiamata: uscite dalla pista, per favore. Grazie!"
+ },
+ {
+  "id": "prezzi",
+  "file": "prezzi.mp3",
+  "categoria": "servizi",
+  "testo": "A Àis Skèiting Sàrnico un'ora di pattinaggio costa otto euro, noleggio dei pattini compreso. Con i vostri pattini, solo cinque euro. Pinguini e orsetti: quattro euro per un'ora!"
+ },
+ {
+  "id": "orari_pista",
+  "file": "orari_pista.mp3",
+  "categoria": "servizi",
+  "testo": "Gli orari di Àis Skèiting Sàrnico: dal lunedì al venerdì dalle quindici alle diciannove e dalle venti e trenta alle ventitré; il sabato, la domenica e i festivi dalle dieci del mattino alle ventitré, orario continuato!"
+ },
+ {
+  "id": "uscita_numero",
+  "file": "uscita_numero.mp3",
+  "categoria": "servizi",
+  "testo": "Ricordiamo che l'ingresso dura un'ora: quando sentite chiamare il vostro numero, uscite dalla pista e riconsegnate il numero alla cassa. Grazie!"
+ },
+ {
+  "id": "pinguini_incustoditi",
+  "file": "pinguini_incustoditi.mp3",
+  "categoria": "servizi",
+  "testo": "Un piccolo favore: pinguini e orsetti non si lasciano mai incustoditi in mezzo alla pista! Quando avete finito, riportateli alla cassa. Grazie!"
+ },
+ {
+  "id": "pausa_pranzo",
+  "file": "pausa_pranzo.mp3",
+  "categoria": "orari",
+  "testo": "La pista chiude per una piccola pausa! Riapriamo alle venti e trenta: vi aspettiamo per la serata sul ghiaccio!"
+ },
+ {
+  "id": "riapertura_pausa",
+  "file": "riapertura_pausa.mp3",
+  "categoria": "orari",
+  "testo": "Si riparte! Àis Skèiting Sàrnico è di nuovo aperta: tutti sul ghiaccio!"
+ },
+ {
+  "id": "turno_fine_uno_0",
+  "file": "turno_fine_uno_0.mp3",
+  "categoria": "turni",
+  "testo": "Il tuo tempo in pista è terminato! Esci dalla pista, grazie, e torna presto a trovarci!"
+ },
+ {
+  "id": "turno_fine_uno_1",
+  "file": "turno_fine_uno_1.mp3",
+  "categoria": "turni",
+  "testo": "Il tuo tempo è finito: ti aspettiamo all'uscita della pista!"
+ },
+ {
+  "id": "turno_fine_uno_2",
+  "file": "turno_fine_uno_2.mp3",
+  "categoria": "turni",
+  "testo": "Ultima chiamata: esci dalla pista, per favore. Grazie!"
+ },
+ {
+  "id": "turno_fine_gruppo_0",
+  "file": "turno_fine_gruppo_0.mp3",
+  "categoria": "turni",
+  "testo": "Il tempo in pista è terminato per tutto il gruppo! Uscite tutti dalla pista, grazie, e tornate a trovarci!"
+ },
+ {
+  "id": "turno_fine_gruppo_1",
+  "file": "turno_fine_gruppo_1.mp3",
+  "categoria": "turni",
+  "testo": "Il vostro tempo è finito: vi aspettiamo tutti all'uscita della pista!"
+ },
+ {
+  "id": "turno_fine_gruppo_2",
+  "file": "turno_fine_gruppo_2.mp3",
+  "categoria": "turni",
+  "testo": "Ultima chiamata per tutto il gruppo: uscite dalla pista, per favore. Grazie!"
+ },
+ {
+  "id": "turno_gruppo",
+  "file": "turno_gruppo.mp3",
+  "categoria": "turni",
+  "testo": "È un gruppo: uscite tutti insieme!"
+ },
+ {
+  "id": "turno_pinguini_1",
+  "file": "turno_pinguini_1.mp3",
+  "categoria": "turni",
+  "testo": "Ricordatevi di riportare alla cassa anche il pinguino o l'orsetto!"
+ },
+ {
+  "id": "jingle_richiamo",
+  "file": "jingle_richiamo.mp3",
+  "categoria": "jingle",
+  "testo": "Campanellini e carillon (richiamo pinguini)"
+ },
+ {
+  "id": "jingle_annuncio",
+  "file": "jingle_annuncio.mp3",
+  "categoria": "jingle",
+  "testo": "Motivetto da organetto (prima degli annunci)"
+ },
+ {
+  "id": "jingle_chiusura",
+  "file": "jingle_chiusura.mp3",
+  "categoria": "jingle",
+  "testo": "Carillon discendente (chiusura)"
+ },
+ {
+  "id": "ta_da",
+  "file": "ta_da.mp3",
+  "categoria": "jingle",
+  "testo": "Fanfara festosa (apertura e auguri)"
+ },
+ {
+  "id": "sonagli",
+  "file": "sonagli.mp3",
+  "categoria": "jingle",
+  "testo": "Sonagli da slitta natalizi"
+ }
+]
