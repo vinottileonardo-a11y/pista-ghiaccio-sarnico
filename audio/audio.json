@@ -8133,6 +8133,24 @@
   "testo": "Ultima chiamata: esci dalla pista, per favore. Grazie!"
  },
  {
+  "id": "turno_fine_voi_0",
+  "file": "turno_fine_voi_0.mp3",
+  "categoria": "turni",
+  "testo": "Il vostro tempo in pista è terminato! Uscite dalla pista, grazie, e tornate a trovarci!"
+ },
+ {
+  "id": "turno_fine_voi_1",
+  "file": "turno_fine_voi_1.mp3",
+  "categoria": "turni",
+  "testo": "Il vostro tempo è finito: vi aspettiamo all'uscita della pista!"
+ },
+ {
+  "id": "turno_fine_voi_2",
+  "file": "turno_fine_voi_2.mp3",
+  "categoria": "turni",
+  "testo": "Ultima chiamata: uscite dalla pista, per favore. Grazie!"
+ },
+ {
   "id": "turno_fine_gruppo_0",
   "file": "turno_fine_gruppo_0.mp3",
   "categoria": "turni",
