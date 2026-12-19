@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Sblocca l'app – Sarnico</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#06101f;color:#fff;font:22px/1.45 -apple-system,system-ui,sans-serif;padding:24px 18px 50px}main{max-width:720px;margin:auto}h1{font-size:34px;margin:0 0 16px}button,a.b{display:block;width:100%;min-height:96px;border:0;border-radius:20px;font:800 30px/1.2 inherit;font-family:inherit;text-align:center;padding:24px 14px;background:#3ecb7f;color:#04140b;text-decoration:none}button.ok{background:#f3c14d}ol{padding-left:30px;font-size:24px}li{margin:14px 0}textarea{width:100%;height:120px;font-size:16px;border-radius:12px;padding:10px;margin-top:12px}.alt{margin-top:40px;border-top:1px solid #2d4a74;padding-top:20px;color:#c9d6ea}a.b{background:#22406b;color:#fff;font-size:24px;min-height:76px}</style></head>
+<body><main><h1>🔑 Sblocca l’app di Sarnico</h1>
+<button id="copia">📋 TOCCA QUI PER COPIARE IL CODICE</button>
+<textarea id="cod" readonly hidden>eyJhIjoic2FybmljbyIsInAiOiJJY2UgU2thdGluZyBTYXJuaWNvIChQUk9WQSBmaW5vIGFsIDIwLzEyIG9yZSAxMikiLCJzIjoiMjAyNy0wMS0yNiIsIm8iOjQwMCwiZiI6IjIwMjYtMTItMjBUMTI6MDA6MDArMDE6MDAiLCJlIjoiMjAyNi0xMi0xOSJ9.JtxnMBfgB5oPxjpOSndzgyWcmcsQu4OwXUYcLm6ZH9JiNwJSYIrHjxlE2J4fAp0PfWYQ8KLqr29cLK7ALQxTvg</textarea>
+<ol><li>Torna nell’<b>app della pista</b>.</li><li>Tieni premuto sulla casella <b>“incolla qui il codice nuovo”</b> e scegli <b>Incolla</b>.</li><li>Tocca <b>ATTIVA</b>.</li></ol>
+<div class="alt"><p><b>Non va?</b> Per lavorare subito usa la pista da questa pagina. Gli incassi di oggi restano qui, separati da quelli dell’app.</p><a class="b" href="./">▶ Apri la pista qui</a></div>
+</main><script>
+const b=document.getElementById('copia'),t=document.getElementById('cod');
+b.onclick=async()=>{let ok=false;try{await navigator.clipboard.writeText(t.value);ok=true}catch(e){t.hidden=false;t.focus();t.setSelectionRange(0,t.value.length);try{ok=document.execCommand('copy')}catch(x){}}
+b.className=ok?'ok':'';b.textContent=ok?'✅ COPIATO! Ora torna nell’app':'Tieni premuto sul codice qui sotto e tocca Copia'};
+</script></body></html>
